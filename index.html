@@ -1,247 +1,266 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en" class="no-js">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>PintDex: your private beer journal</title>
-  <meta name="description" content="PintDex is a free, private beer journal for Android and Linux. Snap the label, score the pour, and build a shelf of every beer you have tried. No account, no ads, no tracking.">
-  <meta name="theme-color" content="#0c0a09">
-  <meta name="color-scheme" content="dark">
-  <link rel="icon" href="assets/img/favicon.png" type="image/png">
-  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-  <link rel="preload" href="assets/fonts/BlackOpsOne-Regular.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/SpecialElite-Regular.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css">
-  <script>document.documentElement.className = "js";</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.className = "js";</script>
+<title>PintDex: a private beer journal for Android and Linux</title>
+<meta name="description" content="PintDex is an offline beer journal. Snap the label, score the pour, and build a shelf of every beer you have tried. No account, no ads, no tracking.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0a090b">
+<link rel="icon" href="assets/img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<!-- TODO when the domain is known: add <link rel="canonical"> and make og:image / og:url absolute -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PintDex">
+<meta property="og:title" content="PintDex: a private beer journal for Android and Linux">
+<meta property="og:description" content="PintDex is an offline beer journal. Snap the label, score the pour, and build a shelf of every beer you have tried. No account, no ads, no tracking.">
+<meta property="og:image" content="assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/fonts/BlackOpsOne-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="assets/fonts/SpecialElite-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/analytics.js"></script>
+<script src="js/main.js" defer></script>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute"><filter id="rough" x="-5%" y="-10%" width="110%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.035 0.1" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="7" xChannelSelector="R" yChannelSelector="G"/></filter><filter id="rough-sm" x="-8%" y="-20%" width="116%" height="140%"><feTurbulence type="fractalNoise" baseFrequency="0.06 0.18" numOctaves="2" seed="9" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3.5" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="PintDex home"><img src="assets/img/logo.webp" width="126" height="62" alt="PintDex"></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <nav aria-label="Main">
+      <ul class="nav-links" id="site-nav">
+        <li><a href="index.html#tour">Features</a></li>
+        <li><a href="download.html">Download</a></li>
+        <li><a href="docs.html">Docs</a></li>
+        <li><a class="plausible-event-name=GitHub+header" href="https://github.com/Kaya0Hz/PintDex" rel="noopener">GitHub&nbsp;&#8599;</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
 
-  <header class="nav">
-    <div class="wrap nav-inner">
-      <a class="brand" href="/" aria-label="PintDex home">
-        <img src="assets/img/icon-192.webp" width="40" height="40" alt="">
-        <span>PintDex</span>
-      </a>
-      <nav aria-label="Main">
-        <ul>
-          <li><a href="#features">Features</a></li>
-          <li><a href="#privacy">Privacy</a></li>
-          <li><a href="docs/">Docs</a></li>
-          <li><a class="nav-cta" href="#download">Download</a></li>
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag tag--green">Offline beer journal</span>
+        <h1 class="hero-logo"><img src="assets/img/logo.webp" width="900" height="444" alt="PintDex" fetchpriority="high"></h1>
+        <p class="lede">PintDex is a private beer journal for Android and Linux. Snap the label, score the pour, and build a shelf of every beer you&rsquo;ve tried.</p>
+        <div class="btn-row">
+          <a class="btn btn--green plausible-event-name=Download+APK+hero" href="https://github.com/Kaya0Hz/PintDex/releases/latest" rel="noopener">Get the Android app</a>
+          <a class="btn btn--ghost" href="download.html">All downloads</a>
+        </div>
+        <ul class="chips" aria-label="Privacy promises">
+          <li>No account</li>
+          <li>No ads</li>
+          <li>No tracking</li>
+          <li>Never goes online</li>
         </ul>
-      </nav>
-    </div>
-  </header>
-
-  <main id="main">
-    <!-- HERO -->
-    <section class="hero">
-      <div class="wrap hero-grid">
-        <div class="hero-copy">
-          <img class="hero-logo" src="assets/img/logo.webp" width="520" height="257" alt="PintDex">
-          <h1>One shelf to rule them all.</h1>
-          <p class="lede">A private beer journal for Android and Linux. Snap the label, score the pour, and build a shelf of every beer you have tried.</p>
-          <div class="cta-row">
-            <a class="btn btn-spray" href="#download">
-              <img src="assets/img/i-download.webp" width="28" height="28" alt="">
-              Get PintDex
-            </a>
-            <a class="btn btn-ghost" href="#features">See what it does</a>
-          </div>
-          <ul class="promises" aria-label="Promises">
-            <li>No account</li>
-            <li>No ads</li>
-            <li>No tracking</li>
-            <li>Free &amp; open source</li>
-          </ul>
-        </div>
-
-        <div class="hero-art" aria-hidden="true">
-          <div class="phone phone-back"><img src="assets/img/card_front.webp" width="540" height="1200" alt=""></div>
-          <div class="phone phone-front"><img src="assets/img/shelf.webp" width="540" height="1200" alt=""></div>
-          <img class="float f1" src="assets/img/f-citrus.webp" width="160" height="152" alt="">
-          <img class="float f2" src="assets/img/f-hop.webp" width="160" height="160" alt="">
-          <img class="float f3" src="assets/img/f-cherry.webp" width="160" height="160" alt="">
-        </div>
       </div>
-    </section>
+      <div class="hero-visual">
+      <div class="phone-stack" aria-label="Screenshots of PintDex: the shelf, a beer card and the stats page">
+        <div class="phone p-left"><img src="assets/shots/2_card_front.webp" width="560" height="1244" alt="A beer card picked up to read: Sunset Hazy IPA with its photo, flavors, drink count and rating" loading="eager"></div>
+        <div class="phone p-main"><img src="assets/shots/1_shelf.webp" width="560" height="1244" alt="The PintDex shelf: beer cards on a dark wall, with counters for beers, drinks and favorites" loading="eager" fetchpriority="high"></div>
+        <div class="phone p-right"><img src="assets/shots/5_stats.webp" width="560" height="1244" alt="The Stats page with a summary, at-a-glance numbers and highlights" loading="eager"></div>
+        <span class="fl" aria-hidden="true" style="left:0;top:2%;--s:68px;--d:-1s;--t:6.5s"><img src="assets/flavors/citrus.webp" width="64" height="64" alt=""></span>
+        <span class="fl" aria-hidden="true" style="left:0;bottom:6%;--s:60px;--d:-2s;--t:7s"><img src="assets/flavors/cherry.webp" width="64" height="64" alt=""></span>
+        <span class="fl" aria-hidden="true" style="right:0;bottom:2%;--s:70px;--d:-4s;--t:6s"><img src="assets/flavors/tropical.webp" width="64" height="64" alt=""></span>
+      </div>
+      <p class="hero-tagline">One shelf to <span class="hl">rule them all.</span></p>
+      </div>
+    </div>
+  </section>
 
-    <!-- HOW IT WORKS -->
-    <section class="section" aria-labelledby="how-title">
-      <div class="wrap">
-        <h2 id="how-title" class="spray">Snap. Score. Shelve.</h2>
-        <ol class="steps">
-          <li class="panel reveal">
-            <img src="assets/img/i-camera.webp" width="56" height="56" alt="">
-            <h3>Snap the label</h3>
-            <p>Take a photo of the can or bottle and frame it yourself. No photo? PintDex gives it a can of its own.</p>
+  <!-- APP TOUR: the phone stays pinned while the steps scroll past -->
+  <section class="section tour-section" id="tour" aria-labelledby="tour-title">
+    <div class="wrap">
+      <h2 class="visually-hidden" id="tour-title">A quick tour of the app</h2>
+      <div class="tour" data-tour>
+
+        <div class="tour-stage">
+          <div class="tour-phone">
+            <div class="layer is-active" data-layer><div class="phone "><img src="assets/shots/1_shelf.webp" width="560" height="1244" alt="The shelf of beer cards, two across, with counters for beers, drinks and favorites" ></div></div>
+            <div class="layer" data-layer aria-hidden="true">
+              <div class="cardstage">
+                <div class="phone "><img src="assets/shots/shelf_dim.webp" width="560" height="1244" alt="" ></div>
+                <div class="flip card-flip" data-flip>
+                  <div class="flip-inner">
+                    <div class="face front"><img src="assets/shots/card_front.webp" width="520" height="857" alt="Front of a beer card: Sunset Hazy IPA, Hopline Brewing, 4.2% ABV, 12 IBU, with citrus, tropical and hop flavors, two drinks logged and a 9 out of 10 rating"></div>
+                    <div class="face back" aria-hidden="true"><img src="assets/shots/card_back.webp" width="520" height="857" alt="Back of the same card: a scorecard for sweet, bitter, body, acidity and overall, purchase info, notes and the last drinks"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="flip-btn-wrap"><button class="btn btn--purple btn--sm" type="button" data-flip-btn aria-pressed="false"><span>Flip the card</span></button></div>
+            </div>
+            <div class="layer" data-layer aria-hidden="true"><div class="phone "><img src="assets/shots/5_stats.webp" width="560" height="1244" alt="The Stats page: Cellar Pulse summary, At a glance counters and Highlights" ></div></div>
+            <div class="layer" data-layer aria-hidden="true"><div class="phone "><img src="assets/shots/4_edit_beer.webp" width="560" height="1244" alt="The Edit Beer screen: title, type chips, brewery, style, ABV, IBU and notes" ></div></div>
+          </div>
+          <ol class="tour-dots" aria-label="App tour steps">
+            <li><button type="button" data-tour-dot aria-label="Step 1: The shelf" title="The shelf"><span></span></button></li>
+            <li><button type="button" data-tour-dot aria-label="Step 2: The cards" title="The cards"><span></span></button></li>
+            <li><button type="button" data-tour-dot aria-label="Step 3: Stats" title="Stats"><span></span></button></li>
+            <li><button type="button" data-tour-dot aria-label="Step 4: Add and tune" title="Add and tune"><span></span></button></li>
+          </ol>
+          <span class="fl" aria-hidden="true" style="left:6%;top:12%;--s:58px;--d:-2s;--t:6s"><img src="assets/flavors/hop.webp" width="64" height="64" alt=""></span>
+          <span class="fl" aria-hidden="true" style="right:6%;bottom:26%;--s:58px;--d:-4s;--t:7s"><img src="assets/flavors/tart.webp" width="64" height="64" alt=""></span>
+        </div>
+
+        <ol class="tour-steps">
+          <li class="tour-step is-active">
+            <span class="tag">1 &middot; The shelf</span>
+            <h2>A wall of beer cards</h2>
+            <p class="lede">Every beer you&rsquo;ve tried is a collectible card, newest first.</p>
+            <ul class="ticks">
+              <li>Show one or two cards across, or a full wall on a wide screen.</li>
+              <li>Sort by newest, 10 to 1, A&ndash;Z or oldest first. It remembers.</li>
+              <li>Heart the keepers, search, and filter by type.</li>
+            </ul>
           </li>
-          <li class="panel panel-green reveal">
-            <img src="assets/img/i-trophy.webp" width="56" height="56" alt="">
-            <h3>Score the pour</h3>
-            <p>Five ratings, up to three flavors, plus brewery, style, ABV, IBU and your own notes.</p>
+          <li class="tour-step">
+            <span class="tag tag--green">2 &middot; The cards</span>
+            <h2>Pick it up. Flip it. Swipe it back.</h2>
+            <p class="lede">Browse the front at a glance, flip it for the scorecard. Go on, try the button.</p>
+            <ul class="ticks">
+              <li><strong>Front:</strong> photo, type, ABV, IBU, brewery, last drink and three flavors.</li>
+              <li><strong>Back:</strong> five ratings, purchase info, notes and your last five drinks.</li>
+              <li><strong>One tap to drink:</strong> hit DRINK to log a drink right now.</li>
+            </ul>
+            <p class="muted">On Android, tapping a card lifts it into a big copy over the darkened shelf. On the Linux desktop, a click flips it in place. Screenshots show sample data.</p>
           </li>
-          <li class="panel reveal">
-            <img src="assets/img/i-drink.webp" width="56" height="56" alt="">
-            <h3>Build your shelf</h3>
-            <p>Every beer becomes a collectible card. Log each drink with one tap and watch the shelf grow.</p>
+          <li class="tour-step">
+            <span class="tag">3 &middot; Stats</span>
+            <h2>Cellar pulse</h2>
+            <p class="lede">See what you actually drink, and what it costs.</p>
+            <ul class="ticks ticks--purple">
+              <li>Beers, drinks, favorites and your average score, plus highlights like most drunk and top favorite.</li>
+              <li>Drinks per month for the last year, and spending.</li>
+              <li>Your taste: average sweet, bitter, body and acidity, and top flavors.</li>
+              <li>Types, top breweries, where you buy, and your top beers.</li>
+            </ul>
+            <p class="muted">Not into a chart? Hide any stats block in Settings.</p>
+          </li>
+          <li class="tour-step">
+            <span class="tag tag--green">4 &middot; Add and tune</span>
+            <h2>Mount the label, jot the notes, score the pour</h2>
+            <p class="lede">The editor draws your photo inside the card&rsquo;s own frame, so what you frame is exactly what the card shows.</p>
+            <ul class="ticks">
+              <li>Five ratings, up to three flavors, where you bought it and what it cost.</li>
+              <li>Brewery, style, ABV, IBU, and notes up to 70 characters.</li>
+              <li>Add past drinks on any day, or remove one.</li>
+            </ul>
           </li>
         </ol>
-      </div>
-    </section>
 
-    <!-- FEATURES: scroll tour. Without JS, with reduced motion, or on short screens it shows as a plain list. -->
-    <section id="features" class="section tour" aria-labelledby="features-title">
-      <div class="wrap">
-        <h2 id="features-title" class="spray spray-purple">What's on the shelf</h2>
       </div>
-      <div class="tour-track" style="--steps: 6">
-        <div class="tour-stage wrap">
-          <div class="tour-device" aria-hidden="true">
-            <div class="phone tour-phone">
-              <div class="tour-screen">
-                <img class="shot" data-step="0" src="assets/img/shelf.webp" width="540" height="1200" alt="">
-                <img class="shot shot-front" data-step="1" src="assets/img/card_front.webp" width="540" height="1200" alt="">
-                <img class="shot shot-back" data-step="2" src="assets/img/card_back.webp" width="540" height="1200" alt="">
-                <img class="shot" data-step="3" src="assets/img/edit_beer.webp" width="540" height="1200" alt="">
-                <img class="shot" data-step="4" src="assets/img/stats.webp" width="540" height="1200" alt="">
-                <img class="shot" data-step="5" src="assets/img/settings.webp" width="540" height="1200" alt="">
-              </div>
-            </div>
-          </div>
-          <div class="tour-copy">
-            <div class="tour-dots" role="group" aria-label="Tour steps"></div>
-            <ol class="tour-steps">
-              <li class="tour-step" data-step="0">
-                <img class="step-shot" src="assets/img/shelf.webp" width="540" height="1200" alt="The PintDex shelf of beer cards" loading="lazy">
-                <div>
-                  <p class="kicker">01 · Shelf</p>
-                  <h3>Your whole shelf.</h3>
-                  <p>Every beer you try becomes a card. One or two across on a phone, up to five on a desktop. Favorites, search and type filters find any beer fast.</p>
-                </div>
-              </li>
-              <li class="tour-step" data-step="1">
-                <img class="step-shot" src="assets/img/card_front.webp" width="540" height="1200" alt="A beer card picked up to read it" loading="lazy">
-                <div>
-                  <p class="kicker">02 · Cards</p>
-                  <h3>Pick it up.</h3>
-                  <p>Tap a card to pick it off the shelf and read it up close: type, ABV, IBU, brewery, flavors, your drinks and your score.</p>
-                </div>
-              </li>
-              <li class="tour-step" data-step="2">
-                <img class="step-shot" src="assets/img/card_back.webp" width="540" height="1200" alt="The back of a beer card with the scorecard" loading="lazy">
-                <div>
-                  <p class="kicker">03 · Scorecard</p>
-                  <h3>Flip it over.</h3>
-                  <p>Flip the card for the full scorecard, then swipe it back onto the shelf. On Linux, just click a card to flip it.</p>
-                </div>
-              </li>
-              <li class="tour-step" data-step="3">
-                <img class="step-shot" src="assets/img/edit_beer.webp" width="540" height="1200" alt="Editing a beer" loading="lazy">
-                <div>
-                  <p class="kicker">04 · Logging</p>
-                  <h3>Every drink counts.</h3>
-                  <p>Log a drink with one tap, or add past drinks on any day. Give each beer a label photo you frame yourself, five ratings, up to three flavors, and where, when and for how much you bought it.</p>
-                </div>
-              </li>
-              <li class="tour-step" data-step="4">
-                <img class="step-shot" src="assets/img/stats.webp" width="540" height="1200" alt="The Stats page" loading="lazy">
-                <div>
-                  <p class="kicker">05 · Stats</p>
-                  <h3>Know your taste.</h3>
-                  <p>Drinks over time, spending, your taste, top flavors, types, breweries, where you buy, and your top beers.</p>
-                </div>
-              </li>
-              <li class="tour-step" data-step="5">
-                <img class="step-shot" src="assets/img/settings.webp" width="540" height="1200" alt="Settings" loading="lazy">
-                <div>
-                  <p class="kicker">06 · Settings</p>
-                  <h3>Make it yours.</h3>
-                  <p>Date style, currency, ml or oz, haptics, reduce motion, new beer defaults, saved places and more.</p>
-                </div>
-              </li>
-            </ol>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- PRIVACY -->
-    <section id="privacy" class="section" aria-labelledby="privacy-title">
-      <div class="wrap">
-        <div class="panel privacy reveal">
-          <h2 id="privacy-title" class="spray">Your beers stay yours.</h2>
-          <p class="privacy-lead">PintDex never goes online. On Android it doesn't even have internet permission. Your beers, photos and settings stay on your device.</p>
-          <ul class="stamps">
-            <li><strong>0</strong><span>accounts</span></li>
-            <li><strong>0</strong><span>ads</span></li>
-            <li><strong>0</strong><span>trackers</span></li>
-            <li><strong>0</strong><span>servers</span></li>
-          </ul>
-          <div class="backup">
-            <img src="assets/img/i-upload.webp" width="48" height="48" alt="">
-            <p><strong>Backups you control.</strong> Export every beer with its photos to a file, import it on a new phone, and get a gentle reminder when it's time. You can also export a CSV spreadsheet.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- DOWNLOAD -->
-    <section id="download" class="section" aria-labelledby="download-title">
-      <div class="wrap">
-        <h2 id="download-title" class="spray spray-purple">Get PintDex</h2>
-        <p class="section-sub">Free, open source, version 1.0.0.</p>
-        <div class="dl-grid">
-          <div class="panel dl reveal">
-            <h3>Android</h3>
-            <p>Download the APK from GitHub and open it on your phone. Android will ask you to allow installs from your browser or file app.</p>
-            <a class="btn btn-spray" href="https://github.com/Kaya0Hz/PintDex/releases/latest">
-              <img src="assets/img/i-download.webp" width="28" height="28" alt="">
-              Download APK
-            </a>
-          </div>
-          <div class="panel panel-green dl dl-soon reveal">
-            <h3>F-Droid</h3>
-            <p>PintDex is on its way to F-Droid, the free and open source app store.</p>
-            <span class="btn btn-disabled" aria-disabled="true">Coming soon</span>
-          </div>
-          <div class="panel dl reveal">
-            <h3>Linux</h3>
-            <p>Runs in Docker with an X11 or XWayland display.</p>
-            <div class="code">
-              <pre><code>xhost +local:
-docker run --rm --init \
-  -e DISPLAY=$DISPLAY \
-  -v /tmp/.X11-unix:/tmp/.X11-unix \
-  -v pintdex-data:/data \
-  ghcr.io/kaya0hz/pintdex:latest
-xhost -local:</code></pre>
-              <button class="copy" type="button" hidden>Copy</button>
-            </div>
-          </div>
-        </div>
-        <p class="note"><strong>Heads up:</strong> the F-Droid and GitHub versions are signed differently and can't update each other. Pick one and stick with it. <a href="download/">Full install guide</a></p>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="wrap footer-grid">
-      <div>
-        <img src="assets/img/logo.webp" width="180" height="89" alt="PintDex" loading="lazy">
-        <p class="small">Free and open source under the MIT License.<br>Please drink responsibly.</p>
-      </div>
-      <ul class="footer-links">
-        <li><a href="docs/">Docs</a></li>
-        <li><a href="download/">Download</a></li>
-        <li><a href="privacy/">Privacy</a></li>
-        <li><a href="https://github.com/Kaya0Hz/PintDex">Source code</a></li>
-        <li><a href="https://github.com/Kaya0Hz/PintDex/blob/main/CHANGELOG.md">Changelog</a></li>
-      </ul>
     </div>
-  </footer>
+  </section>
 
-  <script src="site.js" defer></script>
+  <img class="divider reveal" src="assets/img/divider.webp" width="1200" height="75" alt="" loading="lazy">
+
+  <!-- ALSO IN THE APP: only what the tour above does not already show -->
+  <section class="section section--tight" id="more" aria-labelledby="more-title">
+    <div class="wrap">
+      <div class="section-head section-head--sm reveal">
+        <span class="tag tag--green">And more</span>
+        <h2 id="more-title">Also in the app</h2>
+      </div>
+      <div class="grid">
+        <article class="feature reveal">
+          <img src="assets/icons/clock.webp" width="64" height="64" alt="" loading="lazy">
+          <h3>Backups you control</h3>
+          <p>Export everything with its photos to a file you choose, restore it on a new phone, or export a CSV for your spreadsheet.</p>
+        </article>
+        <article class="feature reveal">
+          <img src="assets/icons/mug.webp" width="64" height="64" alt="" loading="lazy">
+          <h3>Make it yours</h3>
+          <p>Pick your date style, currency and ml or fl oz, set how many cards sit across, and turn haptics or motion down.</p>
+        </article>
+        <article class="feature reveal">
+          <img src="assets/icons/hops.webp" width="64" height="64" alt="" loading="lazy">
+          <h3>Android and Linux</h3>
+          <p>An APK for Android and a Docker image for Linux desktops. Both are on the <a href="download.html">download page</a>.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRIVACY -->
+  <section class="section" id="privacy">
+    <div class="wrap">
+      <div class="panel reveal">
+        <span class="tag tag--green">Private by design</span>
+        <h2 style="font-size:clamp(1.6rem,3.4vw,2.4rem)">Your beers stay on your device.</h2>
+        <p class="lede">PintDex never goes online. On Android it doesn&rsquo;t even have internet permission. Beers, photos and settings stay in the app&rsquo;s private storage, and backups go only where you save them.</p>
+        <div class="pillars">
+          <div class="pillar reveal"><strong>No account</strong><span>Just open it</span></div>
+          <div class="pillar reveal"><strong>No ads</strong><span>Ever</span></div>
+          <div class="pillar reveal"><strong>No tracking</strong><span>Inside the app</span></div>
+          <div class="pillar reveal"><strong>Open source</strong><span>MIT License</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section">
+    <div class="wrap cta">
+      <div class="cap-wrap">
+        <img class="cap" src="assets/img/cap.webp" width="200" height="200" alt="PintDex bottle cap" loading="lazy">
+        <span class="fl" aria-hidden="true" style="left:72%;top:-8%;--s:54px;--d:-1s;--t:5s"><img src="assets/flavors/hop.webp" width="64" height="64" alt=""></span>
+        <span class="fl" aria-hidden="true" style="left:-6%;top:68%;--s:54px;--d:-3s;--t:6s"><img src="assets/flavors/citrus.webp" width="64" height="64" alt=""></span>
+      </div>
+      <div class="reveal">
+        <h2>Crack one open</h2>
+        <p class="lede">Grab the Android app, or run it on Linux with Docker. An <span style="white-space:nowrap">F-Droid</span> listing is coming soon.</p>
+        <div class="btn-row">
+          <a class="btn btn--green plausible-event-name=Download+APK+footer-cta" href="https://github.com/Kaya0Hz/PintDex/releases/latest" rel="noopener">Get the Android app</a>
+          <a class="btn btn--purple" href="download.html">Linux &amp; other options</a>
+          <a class="btn btn--ghost" href="docs.html">Read the docs</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <img class="f-logo" src="assets/img/logo.webp" width="126" height="62" alt="PintDex" loading="lazy">
+        <p class="muted">One shelf to rule them all.<br>A private beer journal for Android and Linux.</p>
+      </div>
+      <div>
+        <h2>Site</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="download.html">Download</a></li>
+          <li><a href="docs.html">Docs</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Project</h2>
+        <ul>
+          <li><a href="https://github.com/Kaya0Hz/PintDex" rel="noopener">Source code on GitHub</a></li>
+          <li><a href="https://github.com/Kaya0Hz/PintDex/releases" rel="noopener">Releases</a></li>
+          <li><a href="https://github.com/Kaya0Hz/PintDex/blob/main/CHANGELOG.md" rel="noopener">Changelog</a></li>
+          <li><a href="https://github.com/Kaya0Hz/PintDex/blob/main/LICENSE" rel="noopener">MIT License</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="fine">
+      PintDex is open source under the MIT License. It bundles the fonts
+      <a href="https://github.com/Kaya0Hz/PintDex/blob/main/assets/fonts/Black_Ops_One/OFL.txt" rel="noopener">Black Ops One</a> (SIL Open Font License 1.1) and
+      <a href="https://github.com/Kaya0Hz/PintDex/blob/main/assets/fonts/Special_Elite/LICENSE.txt" rel="noopener">Special Elite</a> (Apache License 2.0), which this site uses too.<br>
+      This website uses Plausible Analytics: no cookies, no personal data. The app itself never goes online.
+    </p>
+  </div>
+</footer>
 </body>
 </html>

@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.className = "js";</script>
+<title>PintDex docs: install, add beers, stats and backups</title>
+<meta name="description" content="How to install PintDex, add and rate beers, log drinks, read your stats, back up your shelf and change settings.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0a090b">
+<link rel="icon" href="assets/img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<!-- TODO when the domain is known: add <link rel="canonical"> and make og:image / og:url absolute -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PintDex">
+<meta property="og:title" content="PintDex docs: install, add beers, stats and backups">
+<meta property="og:description" content="How to install PintDex, add and rate beers, log drinks, read your stats, back up your shelf and change settings.">
+<meta property="og:image" content="assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/fonts/BlackOpsOne-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="assets/fonts/SpecialElite-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/analytics.js"></script>
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute"><filter id="rough" x="-5%" y="-10%" width="110%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.035 0.1" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="7" xChannelSelector="R" yChannelSelector="G"/></filter><filter id="rough-sm" x="-8%" y="-20%" width="116%" height="140%"><feTurbulence type="fractalNoise" baseFrequency="0.06 0.18" numOctaves="2" seed="9" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3.5" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="PintDex home"><img src="assets/img/logo.webp" width="126" height="62" alt="PintDex"></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <nav aria-label="Main">
+      <ul class="nav-links" id="site-nav">
+        <li><a href="index.html#tour">Features</a></li>
+        <li><a href="download.html">Download</a></li>
+        <li><a href="docs.html" aria-current="page">Docs</a></li>
+        <li><a class="plausible-event-name=GitHub+header" href="https://github.com/Kaya0Hz/PintDex" rel="noopener">GitHub&nbsp;&#8599;</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <span class="tag">Docs</span>
+      <h1>How PintDex works</h1>
+      <p class="lede">Written for version 1.0.0. For every change in every release, see the <a href="https://github.com/Kaya0Hz/PintDex/blob/main/CHANGELOG.md" rel="noopener">changelog</a>.</p>
+      <div class="hero-floats" aria-hidden="true">
+        <span class="fl" aria-hidden="true" style="right:22%;top:6px;--s:62px;--d:-1s;--t:6s"><img src="assets/flavors/citrus.webp" width="64" height="64" alt=""></span>
+        <span class="fl" aria-hidden="true" style="right:10%;top:56px;--s:56px;--d:-3s;--t:5.5s"><img src="assets/flavors/hop.webp" width="64" height="64" alt=""></span>
+        <span class="fl" aria-hidden="true" style="right:2%;top:2px;--s:58px;--d:-2s;--t:7s"><img src="assets/flavors/cherry.webp" width="64" height="64" alt=""></span>
+        <span class="fl" aria-hidden="true" style="right:16%;top:132px;--s:64px;--d:-4s;--t:6.5s"><img src="assets/flavors/tropical.webp" width="64" height="64" alt=""></span>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap docs">
+    <nav class="toc" aria-label="On this page">
+      <h2>On this page</h2>
+      <ol>
+        <li><a href="#install">Install</a></li>
+        <li><a href="#shelf">The shelf and cards</a></li>
+        <li><a href="#add-beer">Add and edit a beer</a></li>
+        <li><a href="#drinks">Log drinks</a></li>
+        <li><a href="#stats">Stats</a></li>
+        <li><a href="#backups">Backups and export</a></li>
+        <li><a href="#settings">Settings</a></li>
+        <li><a href="#privacy">Privacy</a></li>
+      </ol>
+    </nav>
+
+    <article class="doc-body">
+
+      <section id="install">
+        <h2>Install</h2>
+        <h3>Android</h3>
+        <ol class="steps">
+          <li>Download the latest APK from the <a href="https://github.com/Kaya0Hz/PintDex/releases" rel="noopener">Releases page</a>.</li>
+          <li>Open it on your phone.</li>
+          <li>PintDex isn&rsquo;t from the Play Store, so Android will ask you to allow installs from your browser or file app.</li>
+        </ol>
+        <h3>Linux (Docker)</h3>
+        <p>You need Docker and an X11 or XWayland display. The first line lets the container open a window, and the last line takes that permission back.</p>
+        <div class="code has-copy">
+          <button class="copy" type="button" data-copy="docker-cmd" aria-label="Copy the Docker commands">Copy</button>
+<pre id="docker-cmd">xhost +local:
+docker run --rm --init -e DISPLAY=$DISPLAY -v /tmp/.X11-unix:/tmp/.X11-unix -v pintdex-data:/data ghcr.io/kaya0hz/pintdex:latest
+xhost -local:</pre>
+        </div>
+        <p>Your beers are kept in the <code class="inline">pintdex-data</code> volume. The container draws in software, so it can feel slower than a native app. More options are on the <a href="download.html">download page</a>.</p>
+      </section>
+
+      <section id="shelf">
+        <h2>The shelf and cards</h2>
+        <p>Your beers live on a shelf of cards. On a phone you can show one or two across, and on a wide window such as the Linux desktop you get a full wall, three to five across.</p>
+        <div class="doc-pair">
+          <figure><div class="phone "><img src="assets/shots/1_shelf.webp" width="560" height="1244" alt="The shelf of beer cards, two across" ></div><figcaption>The shelf, two cards across.</figcaption></figure>
+          <figure><div class="phone "><img src="assets/shots/3_card_back.webp" width="560" height="1244" alt="The back of a beer card with the scorecard" ></div><figcaption>The back of a card.</figcaption></figure>
+        </div>
+        <h3>Sorting and finding</h3>
+        <ul>
+          <li>Sort by newest (the default), 10 to 1, A&ndash;Z or oldest. PintDex remembers your choice.</li>
+          <li>Heart a beer to make it a favorite, and use the heart to show only favorites.</li>
+          <li>Use search and the type filters to narrow a big shelf.</li>
+        </ul>
+        <h3>Reading a card</h3>
+        <ul>
+          <li><strong>Front:</strong> the photo, type, ABV, IBU, brewery, last drink and three flavors.</li>
+          <li><strong>Back:</strong> the five ratings, purchase info, notes and the last five drinks.</li>
+          <li><strong>Android:</strong> tap a card to lift it into a big copy over the darkened shelf. Tap it to flip. Tap outside, swipe it down or go back to put it back.</li>
+          <li><strong>Linux desktop:</strong> click a card to flip it in place.</li>
+        </ul>
+      </section>
+
+      <section id="add-beer">
+        <h2>Add and edit a beer</h2>
+        <p>Tap the big <strong>+</strong> in the bottom bar to add a beer. To change one later, hit EDIT on its card.</p>
+        <div class="doc-pair">
+          <figure><div class="phone "><img src="assets/shots/4_edit_beer.webp" width="560" height="1244" alt="The Edit Beer screen" ></div><figcaption>Edit Beer.</figcaption></figure>
+        </div>
+        <table class="kv">
+          <tbody>
+            <tr><th>Title</th><td>Up to 40 characters.</td></tr>
+            <tr><th>Type</th><td>Pick a type chip such as Sour, Ale, Stout, Lager, IPA, Porter, Wheat, Pilsner, Amber or Other, then add your own style text if you like.</td></tr>
+            <tr><th>Photo</th><td>Drag and pinch to frame it. The photo shows through the card&rsquo;s own frame, so what you frame is what the card shows.</td></tr>
+            <tr><th>Details</th><td>Brewery, style, ABV and IBU.</td></tr>
+            <tr><th>Notes</th><td>Up to 70 characters.</td></tr>
+            <tr><th>Ratings</th><td>Five scores out of ten: sweet, bitter, body, acidity and overall.</td></tr>
+            <tr><th>Flavors</th><td>Up to three.</td></tr>
+            <tr><th>Purchase</th><td>Where you bought it (with saved places), purchase date and optional time, serving size and prices.</td></tr>
+          </tbody>
+        </table>
+        <h3>Flavor badges</h3>
+        <p>Pick up to three per beer. These are all 24:</p>
+        <ul class="flavors flavors--static">
+          <li><img src="assets/flavors/banana.webp" width="56" height="56" alt="" loading="lazy">Banana</li>
+          <li><img src="assets/flavors/biscuit.webp" width="56" height="56" alt="" loading="lazy">Biscuit</li>
+          <li><img src="assets/flavors/bready.webp" width="56" height="56" alt="" loading="lazy">Bready</li>
+          <li><img src="assets/flavors/caramel.webp" width="56" height="56" alt="" loading="lazy">Caramel</li>
+          <li><img src="assets/flavors/cherry.webp" width="56" height="56" alt="" loading="lazy">Cherry</li>
+          <li><img src="assets/flavors/chocolate.webp" width="56" height="56" alt="" loading="lazy">Chocolate</li>
+          <li><img src="assets/flavors/citrus.webp" width="56" height="56" alt="" loading="lazy">Citrus</li>
+          <li><img src="assets/flavors/coconut.webp" width="56" height="56" alt="" loading="lazy">Coconut</li>
+          <li><img src="assets/flavors/coffee.webp" width="56" height="56" alt="" loading="lazy">Coffee</li>
+          <li><img src="assets/flavors/earthy.webp" width="56" height="56" alt="" loading="lazy">Earthy</li>
+          <li><img src="assets/flavors/floral.webp" width="56" height="56" alt="" loading="lazy">Floral</li>
+          <li><img src="assets/flavors/fruity.webp" width="56" height="56" alt="" loading="lazy">Fruity</li>
+          <li><img src="assets/flavors/herbal.webp" width="56" height="56" alt="" loading="lazy">Herbal</li>
+          <li><img src="assets/flavors/honey.webp" width="56" height="56" alt="" loading="lazy">Honey</li>
+          <li><img src="assets/flavors/hop.webp" width="56" height="56" alt="" loading="lazy">Hop</li>
+          <li><img src="assets/flavors/oak.webp" width="56" height="56" alt="" loading="lazy">Oak</li>
+          <li><img src="assets/flavors/peanut.webp" width="56" height="56" alt="" loading="lazy">Peanut</li>
+          <li><img src="assets/flavors/pine.webp" width="56" height="56" alt="" loading="lazy">Pine</li>
+          <li><img src="assets/flavors/smokey.webp" width="56" height="56" alt="" loading="lazy">Smokey</li>
+          <li><img src="assets/flavors/spicy.webp" width="56" height="56" alt="" loading="lazy">Spicy</li>
+          <li><img src="assets/flavors/tart.webp" width="56" height="56" alt="" loading="lazy">Tart</li>
+          <li><img src="assets/flavors/tropical.webp" width="56" height="56" alt="" loading="lazy">Tropical</li>
+          <li><img src="assets/flavors/vanilla.webp" width="56" height="56" alt="" loading="lazy">Vanilla</li>
+          <li><img src="assets/flavors/wheat.webp" width="56" height="56" alt="" loading="lazy">Wheat</li>
+        </ul>
+        <p>A total cost you enter is what the card and Stats count. Without one, they use the price per unit for each drink.</p>
+        <h3>Delete a beer</h3>
+        <p>Use Delete in Edit beer. PintDex asks you to confirm. It removes the app&rsquo;s own copy of the photo and never the one in your gallery.</p>
+      </section>
+
+      <section id="drinks">
+        <h2>Log drinks</h2>
+        <ul>
+          <li>Hit <strong>DRINK</strong> on a card to log a drink now. You get a light haptic buzz if haptics are on.</li>
+          <li>In Edit beer you can see every drink, add a past drink on any day (the time is optional) or remove one.</li>
+          <li>A new beer&rsquo;s first drink is its purchase date if you set one, otherwise the moment you save it.</li>
+          <li>Drinks and dates without a time show only the day.</li>
+        </ul>
+      </section>
+
+      <section id="stats">
+        <h2>Stats</h2>
+        <div class="doc-pair">
+          <figure><div class="phone "><img src="assets/shots/5_stats.webp" width="560" height="1244" alt="The Stats page" ></div><figcaption>Stats.</figcaption></figure>
+        </div>
+        <ul>
+          <li>A summary line and at-a-glance numbers: beers, drinks, favorites and average score, with a rating bar.</li>
+          <li>Highlights: most drunk, last drink, top favorite and unique breweries.</li>
+          <li>Drinks per month for the last year, and spending.</li>
+          <li>Your taste: average sweet, bitter, body and acidity, and your top flavors.</li>
+          <li>Types, top breweries, where you buy, and top beers (five, then &ldquo;Show all&rdquo;). Tap a beer to pick it up.</li>
+        </ul>
+        <p>You can hide drinks over time, spending, your taste, types &amp; breweries, and where you buy in <a href="#settings">Settings</a>.</p>
+      </section>
+
+      <section id="backups">
+        <h2>Backups and export</h2>
+        <p>Because everything stays on your device, a backup is how you keep your shelf safe and how you move it to a new phone.</p>
+        <ul>
+          <li><strong>Export:</strong> save a backup, with every photo included, to wherever you choose. On Android that is the &ldquo;Save as&rdquo; screen.</li>
+          <li><strong>Import:</strong> restore a backup. A file that isn&rsquo;t a PintDex backup is refused and changes nothing.</li>
+          <li><strong>Last backup:</strong> the date of your most recent export is shown.</li>
+          <li><strong>Reminders:</strong> the home screen nudges you when it&rsquo;s time again: you have 5 or more beers and no backup yet, 5 new beers since the last one, or 30 days. &ldquo;Later&rdquo; waits a week.</li>
+          <li><strong>CSV:</strong> export a spreadsheet of beers, ratings and drinks for Excel or Google Sheets.</li>
+        </ul>
+        <div class="note">Erase all data offers a backup first, then asks you to type <code class="inline">ERASE</code>. Your settings stay.</div>
+      </section>
+
+      <section id="settings">
+        <h2>Settings</h2>
+        <div class="doc-pair">
+          <figure><div class="phone "><img src="assets/shots/6_settings.webp" width="560" height="1244" alt="The Settings screen" ></div><figcaption>Settings.</figcaption></figure>
+        </div>
+        <table class="kv">
+          <tbody>
+            <tr><th>Shelf</th><td>Cards across, sort order, and whether to open on Favorites.</td></tr>
+            <tr><th>Cards &amp; dates</th><td>Date style (&ldquo;1 Oct 2026&rdquo; or &ldquo;Oct 1, 2026&rdquo;), currency (dollar, euro, pound, yen or kr), and ml or US fl oz. Times follow your phone&rsquo;s 24-hour setting.</td></tr>
+            <tr><th>Feel</th><td>Haptic buzz, reduce motion, home tips and the home slogan (new each launch, keep one, or off).</td></tr>
+            <tr><th>Stats</th><td>Show or hide drinks over time, spending, your taste, types &amp; breweries, and where you buy.</td></tr>
+            <tr><th>New beer defaults</th><td>Serving size and &ldquo;Bought at&rdquo;.</td></tr>
+            <tr><th>Saved places</th><td>Rename (this also renames them on your beers) or delete.</td></tr>
+            <tr><th>Backup &amp; About</th><td>Backup and restore, plus version, release notes and licenses. Erase all data lives here too.</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="privacy">
+        <h2>Privacy</h2>
+        <p>No account, no ads, no tracking. PintDex never goes online, and on Android it doesn&rsquo;t even have internet permission. Your beers, photos and settings stay on your device, and backups go only where you save them.</p>
+        <p>The source is public under the <a href="https://github.com/Kaya0Hz/PintDex/blob/main/LICENSE" rel="noopener">MIT License</a>, so you can check for yourself.</p>
+      </section>
+
+    </article>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <img class="f-logo" src="assets/img/logo.webp" width="126" height="62" alt="PintDex" loading="lazy">
+        <p class="muted">One shelf to rule them all.<br>A private beer journal for Android and Linux.</p>
+      </div>
+      <div>
+        <h2>Site</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="download.html">Download</a></li>
+          <li><a href="docs.html">Docs</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Project</h2>
+        <ul>
+          <li><a href="https://github.com/Kaya0Hz/PintDex" rel="noopener">Source code on GitHub</a></li>
+          <li><a href="https://github.com/Kaya0Hz/PintDex/releases" rel="noopener">Releases</a></li>
+          <li><a href="https://github.com/Kaya0Hz/PintDex/blob/main/CHANGELOG.md" rel="noopener">Changelog</a></li>
+          <li><a href="https://github.com/Kaya0Hz/PintDex/blob/main/LICENSE" rel="noopener">MIT License</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="fine">
+      PintDex is open source under the MIT License. It bundles the fonts
+      <a href="https://github.com/Kaya0Hz/PintDex/blob/main/assets/fonts/Black_Ops_One/OFL.txt" rel="noopener">Black Ops One</a> (SIL Open Font License 1.1) and
+      <a href="https://github.com/Kaya0Hz/PintDex/blob/main/assets/fonts/Special_Elite/LICENSE.txt" rel="noopener">Special Elite</a> (Apache License 2.0), which this site uses too.<br>
+      This website uses Plausible Analytics: no cookies, no personal data. The app itself never goes online.
+    </p>
+  </div>
+</footer>
+</body>
+</html>
