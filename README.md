@@ -1,24 +1,59 @@
 # PintDex website (static)
 
-Plain HTML, CSS and a little JavaScript. No build step, no dependencies, no frameworks.
-Upload the contents of this folder to any static host (GitHub Pages, Netlify, Cloudflare Pages, nginx...).
+The site for https://pintdex.com. Plain HTML, CSS and a little JavaScript.
+No build step, no dependencies, no frameworks. Hosted on GitHub Pages.
 
     index.html      landing page
     download.html   Android APK, Linux Docker, F-Droid (coming soon), build from source
-    docs.html       install, cards, adding beers, stats, backups, settings, privacy
+    docs.html       install, cards, adding beers, stats, backups, settings, app privacy
+    privacy.html    website privacy (Plausible, GitHub Pages)
+    404.html        "page not found" (uses root-absolute /paths, because GitHub Pages
+                    serves it for missing pages at any depth)
     css/style.css   all styling (dark mode only)
     js/main.js      mobile menu, card-flip demo, copy button, docs contents highlight
     js/analytics.js Plausible setup (see below)
-    assets/         images (webp), fonts (+ their licenses), screenshots
+    assets/         images (webp), fonts (woff2, + their licenses), screenshots
+    CNAME           custom domain for GitHub Pages (pintdex.com)
+    .nojekyll       tells GitHub Pages to serve the files as they are
+    robots.txt, sitemap.xml
 
 Preview locally: `python3 -m http.server` in this folder, then open http://localhost:8000
+(the 404 page only shows up like that on GitHub Pages; locally open /404.html directly).
+
+## GitHub Pages setup
+
+1. Push this folder to its own **public** GitHub repository (Pages on a free account needs a public repo).
+   Keep it separate from the app repo.
+2. Repo > Settings > Pages: Source "Deploy from a branch", branch `main`, folder `/ (root)`.
+3. Custom domain: `pintdex.com` (matches the `CNAME` file). Tick **Enforce HTTPS** once the
+   certificate is ready (it can take a while after the DNS change).
+4. Verify the domain: your GitHub account Settings > Pages > Add a domain. This stops anyone
+   else's repository from taking pintdex.com over.
+5. DNS at Namecheap (Advanced DNS): delete the parking records (the `@` URL redirect and the
+   `www` CNAME to parkingpage), then add:
+
+   | Type  | Host | Value                |
+   |-------|------|----------------------|
+   | A     | @    | 185.199.108.153      |
+   | A     | @    | 185.199.109.153      |
+   | A     | @    | 185.199.110.153      |
+   | A     | @    | 185.199.111.153      |
+   | AAAA  | @    | 2606:50c0:8000::153  |
+   | AAAA  | @    | 2606:50c0:8001::153  |
+   | AAAA  | @    | 2606:50c0:8002::153  |
+   | AAAA  | @    | 2606:50c0:8003::153  |
+   | CNAME | www  | kaya0hz.github.io.   |
+
+   No wildcard (`*`) records: GitHub warns they allow domain takeovers. www then redirects to pintdex.com.
 
 ## Plausible analytics
 
-1. Add your site in Plausible (cloud, or your own self-hosted instance).
-2. Open `js/analytics.js` and set `PLAUSIBLE_DOMAIN` to that domain (e.g. `pintdex.app`, no https://).
-   Self-hosting? Also set `PLAUSIBLE_HOST` to your instance, e.g. `https://stats.example.com`.
-3. Until you change the placeholder, the script loads nothing and sends nothing.
+1. Add `pintdex.com` as a site in Plausible.
+2. `js/analytics.js` already has `PLAUSIBLE_DOMAIN = "pintdex.com"` and loads the classic script
+   with the tagged-events and outbound-links extensions. If Plausible shows you a newer per-site
+   snippet (a script URL ending in `pa-....js`), paste that URL into `PLAUSIBLE_SCRIPT_URL`, and
+   switch on outbound links in Plausible: Site settings > General > Site installation.
+3. Plausible ignores localhost, so local previews send nothing. Set `PLAUSIBLE_DOMAIN = ""` to turn it off.
 4. In Plausible: Site settings > Goals > add these **custom events** to see them in the dashboard:
 
 | Event name              | Fires when                                   |
@@ -33,24 +68,25 @@ Preview locally: `python3 -m http.server` in this folder, then open http://local
 | GitHub watch fdroid     | "PintDex on GitHub" in the F-Droid card      |
 | README link             | README link on the Download page             |
 
-   Also turn on the **Outbound link clicks** goal: clicks to GitHub Releases are outbound links.
-   The events work through CSS classes such as `plausible-event-name=Download+APK` (the "tagged events"
-   feature), so you can add more by adding a class to any link or button.
-5. If Plausible gives you a newer per-site snippet, you can paste it into the `<head>` of the three pages instead
-   and delete `js/analytics.js` (and its `<script>` tag).
+   Also add the **Outbound link clicks** goal: clicks to GitHub Releases are outbound links.
+   The events work through CSS classes such as `plausible-event-name=Download+APK`, so you can
+   add more by adding a class to any link or button.
 
-The footer says the site uses Plausible; the app itself never goes online.
+If you change what the site collects or where it is hosted, update `privacy.html` and its date.
 
-## Still to fill in once you have a domain
+## When something changes
 
-- `<link rel="canonical">`, and absolute URLs for `og:image` / `og:url` (marked with a TODO comment in each page's head)
-- A sitemap.xml if you want one
-- Contact details in the footer
+- **New release:** the version and date on download.html ("Current release") and docs.html
+  ("Written for version") are typed by hand. The download buttons link to
+  https://github.com/Kaya0Hz/PintDex/releases/latest, so they never go stale.
+- **F-Droid listing goes live:** turn the "Coming soon" card on download.html into a real button
+  to the F-Droid page, and update the "coming soon" text on index.html and in the download page
+  description. Keep the signature warning.
+- **Page added or removed:** update sitemap.xml and the footer links on every page (including 404.html).
 
 ## Notes
 
 - Colors are from the app's code: neon green #BCF40E, neon purple #983AEC, cream #F4E2BF.
-- Fonts: Black Ops One (SIL OFL 1.1) and Special Elite (Apache 2.0), same as the app. Licenses are in assets/fonts/.
-- The Android button links to https://github.com/Kaya0Hz/PintDex/releases/latest, so it never goes stale.
-  The version number on the Download page (1.0.0) is typed by hand: update it when you release.
-- The six app screenshots are the ones from the repo/README.
+- Fonts: Black Ops One (SIL OFL 1.1) and Special Elite (Apache 2.0), same as the app, converted
+  losslessly to woff2. Licenses are in assets/fonts/.
+- The six app screenshots are the ones from the app repo's README (sample data).

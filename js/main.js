@@ -145,20 +145,26 @@
 
   /* ---- Copy buttons ---- */
   document.querySelectorAll("[data-copy]").forEach(function (btn) {
+    /* remember the original text once, so quick repeat clicks can't leave it stuck on "Copied" */
+    var idleText = btn.textContent, idleLabel = btn.getAttribute("aria-label"), resetTimer = null;
+    var showFor = function (text, label) {
+      btn.textContent = text;
+      btn.setAttribute("aria-label", label);
+      clearTimeout(resetTimer);
+      resetTimer = setTimeout(function () {
+        btn.textContent = idleText;
+        if (idleLabel) btn.setAttribute("aria-label", idleLabel); else btn.removeAttribute("aria-label");
+      }, 1800);
+    };
     btn.addEventListener("click", function () {
       var target = document.getElementById(btn.getAttribute("data-copy"));
       if (!target) return;
       var text = target.textContent.replace(/\s+$/, "");
       var done = function () {
-        var old = btn.textContent, oldLabel = btn.getAttribute("aria-label");
-        btn.textContent = "Copied";
-        btn.setAttribute("aria-label", "Copied to clipboard");
-        setTimeout(function () {
-          btn.textContent = old;
-          if (oldLabel) btn.setAttribute("aria-label", oldLabel);
-        }, 1800);
+        showFor("Copied", "Copied to clipboard");
         track("Copy Docker command");
       };
+      var failed = function () { showFor("Press Ctrl+C", "Copy failed: select the text and press Ctrl+C"); };
       var fallback = function () {
         var ta = document.createElement("textarea");
         ta.value = text;
@@ -167,8 +173,10 @@
         ta.style.opacity = "0";
         document.body.appendChild(ta);
         ta.select();
-        try { document.execCommand("copy"); done(); } catch (e) { btn.textContent = "Press Ctrl+C"; }
+        var ok = false;
+        try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
         document.body.removeChild(ta);
+        if (ok) done(); else failed();
       };
       if (navigator.clipboard && window.isSecureContext) {
         navigator.clipboard.writeText(text).then(done, fallback);
@@ -188,15 +196,15 @@
     var sections = Object.keys(map)
       .map(function (id) { return document.getElementById(id); })
       .filter(Boolean);
-    var current = null;
+    var activeId = null;
     var io = new IntersectionObserver(
       function (entries) {
         entries.forEach(function (en) {
           if (en.isIntersecting) {
-            current = en.target.id;
+            activeId = en.target.id;
             Object.keys(map).forEach(function (id) {
-              map[id].classList.toggle("is-active", id === current);
-              if (id === current) map[id].setAttribute("aria-current", "true");
+              map[id].classList.toggle("is-active", id === activeId);
+              if (id === activeId) map[id].setAttribute("aria-current", "true");
               else map[id].removeAttribute("aria-current");
             });
           }

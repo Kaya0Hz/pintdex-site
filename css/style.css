@@ -8,14 +8,14 @@
 
 @font-face {
   font-family: "Black Ops One";
-  src: url("../assets/fonts/BlackOpsOne-Regular.ttf") format("truetype");
+  src: url("../assets/fonts/BlackOpsOne-Regular.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: "Special Elite";
-  src: url("../assets/fonts/SpecialElite-Regular.ttf") format("truetype");
+  src: url("../assets/fonts/SpecialElite-Regular.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -655,6 +655,7 @@ code.inline {
 .toc a.is-active { color: var(--green); border-left-color: var(--green); }
 
 .doc-body { max-width: 78ch; }
+.page-body { padding-bottom: 60px; }
 .doc-body section { padding-top: 6px; margin-bottom: 2.6rem; }
 .doc-body h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); }
 .doc-body h3 { margin-top: 1.4em; font-size: 1.15rem; color: var(--purple-lite); }

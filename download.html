@@ -11,17 +11,20 @@
 <link rel="icon" href="assets/img/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-<!-- TODO when the domain is known: add <link rel="canonical"> and make og:image / og:url absolute -->
+<link rel="canonical" href="https://pintdex.com/download.html">
+<meta property="og:url" content="https://pintdex.com/download.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PintDex">
 <meta property="og:title" content="Download PintDex for Android and Linux">
 <meta property="og:description" content="Download the PintDex APK for Android from GitHub Releases, run it on Linux with Docker, or build it from source. F-Droid is coming soon.">
-<meta property="og:image" content="assets/img/og.jpg">
+<meta property="og:image" content="https://pintdex.com/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="assets/fonts/BlackOpsOne-Regular.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="preload" href="assets/fonts/SpecialElite-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="assets/fonts/BlackOpsOne-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/SpecialElite-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/style.css">
-<script src="js/analytics.js"></script>
+<script src="js/analytics.js" defer></script>
 <script src="js/main.js" defer></script>
 </head>
 <body>
@@ -98,6 +101,7 @@ xhost -local:</pre>
           <span class="badge badge--soon">Coming soon</span>
           <h2>F-Droid</h2>
           <p>An F-Droid listing is on the way. Until then, the APK on GitHub is the way to install on Android.</p>
+          <p class="muted"><strong>Good to know:</strong> F-Droid signs its APK with its own key, so the F-Droid and GitHub versions can&rsquo;t update each other. To switch, export a backup, uninstall, install the other version and import the backup.</p>
           <p class="muted">Want to know when it lands? Watch the repository on GitHub.</p>
           <div class="btn-row">
             <a class="btn btn--ghost btn--sm plausible-event-name=GitHub+watch+fdroid" href="https://github.com/Kaya0Hz/PintDex" rel="noopener">PintDex on GitHub</a>
@@ -146,6 +150,7 @@ flutter test</pre>
           <li><a href="index.html">Home</a></li>
           <li><a href="download.html">Download</a></li>
           <li><a href="docs.html">Docs</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
         </ul>
       </div>
       <div>
@@ -162,7 +167,8 @@ flutter test</pre>
       PintDex is open source under the MIT License. It bundles the fonts
       <a href="https://github.com/Kaya0Hz/PintDex/blob/main/assets/fonts/Black_Ops_One/OFL.txt" rel="noopener">Black Ops One</a> (SIL Open Font License 1.1) and
       <a href="https://github.com/Kaya0Hz/PintDex/blob/main/assets/fonts/Special_Elite/LICENSE.txt" rel="noopener">Special Elite</a> (Apache License 2.0), which this site uses too.<br>
-      This website uses Plausible Analytics: no cookies, no personal data. The app itself never goes online.
+      This website counts visits with Plausible Analytics: no cookies, and no personal data is stored.
+      <a href="privacy.html">Website privacy</a>. The app itself never goes online.
     </p>
   </div>
 </footer>

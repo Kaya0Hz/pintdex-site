@@ -11,17 +11,20 @@
 <link rel="icon" href="assets/img/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-<!-- TODO when the domain is known: add <link rel="canonical"> and make og:image / og:url absolute -->
+<link rel="canonical" href="https://pintdex.com/docs.html">
+<meta property="og:url" content="https://pintdex.com/docs.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PintDex">
 <meta property="og:title" content="PintDex docs: install, add beers, stats and backups">
 <meta property="og:description" content="How to install PintDex, add and rate beers, log drinks, read your stats, back up your shelf and change settings.">
-<meta property="og:image" content="assets/img/og.jpg">
+<meta property="og:image" content="https://pintdex.com/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="assets/fonts/BlackOpsOne-Regular.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="preload" href="assets/fonts/SpecialElite-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="assets/fonts/BlackOpsOne-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/SpecialElite-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/style.css">
-<script src="js/analytics.js"></script>
+<script src="js/analytics.js" defer></script>
 <script src="js/main.js" defer></script>
 </head>
 <body>
@@ -84,6 +87,7 @@
           <li>Open it on your phone.</li>
           <li>PintDex isn&rsquo;t from the Play Store, so Android will ask you to allow installs from your browser or file app.</li>
         </ol>
+        <div class="note"><strong>GitHub or F-Droid?</strong> Once PintDex is on F-Droid, keep in mind that F-Droid signs its APK with its own key, so the two versions can&rsquo;t update each other. To switch, export a <a href="#backups">backup</a>, uninstall, install the other version and import the backup.</div>
         <h3>Linux (Docker)</h3>
         <p>You need Docker and an X11 or XWayland display. The first line lets the container open a window, and the last line takes that permission back.</p>
         <div class="code has-copy">
@@ -200,8 +204,8 @@ xhost -local:</pre>
           <li><strong>Export:</strong> save a backup, with every photo included, to wherever you choose. On Android that is the &ldquo;Save as&rdquo; screen.</li>
           <li><strong>Import:</strong> restore a backup. A file that isn&rsquo;t a PintDex backup is refused and changes nothing.</li>
           <li><strong>Last backup:</strong> the date of your most recent export is shown.</li>
-          <li><strong>Reminders:</strong> the home screen nudges you when it&rsquo;s time again: you have 5 or more beers and no backup yet, 5 new beers since the last one, or 30 days. &ldquo;Later&rdquo; waits a week.</li>
-          <li><strong>CSV:</strong> export a spreadsheet of beers, ratings and drinks for Excel or Google Sheets.</li>
+          <li><strong>Reminders:</strong> the home screen nudges you when it&rsquo;s time again: you have 5 or more beers and no backup yet, 5 new beers since the last one, or 30 days. &ldquo;Later&rdquo; waits a week. You can switch the reminder off in Settings.</li>
+          <li><strong>CSV:</strong> export a spreadsheet of beers, ratings and drinks for Excel or Google Sheets. A CSV isn&rsquo;t a backup: it has no photos and can&rsquo;t be imported.</li>
         </ul>
         <div class="note">Erase all data offers a backup first, then asks you to type <code class="inline">ERASE</code>. Your settings stay.</div>
       </section>
@@ -219,7 +223,9 @@ xhost -local:</pre>
             <tr><th>Stats</th><td>Show or hide drinks over time, spending, your taste, types &amp; breweries, and where you buy.</td></tr>
             <tr><th>New beer defaults</th><td>Serving size and &ldquo;Bought at&rdquo;.</td></tr>
             <tr><th>Saved places</th><td>Rename (this also renames them on your beers) or delete.</td></tr>
-            <tr><th>Backup &amp; About</th><td>Backup and restore, plus version, release notes and licenses. Erase all data lives here too.</td></tr>
+            <tr><th>Backup</th><td>Export and import a backup, the backup reminder switch, and CSV export.</td></tr>
+            <tr><th>About</th><td>Version, release notes and licenses.</td></tr>
+            <tr><th>Danger zone</th><td>Erase all data. Your settings stay.</td></tr>
           </tbody>
         </table>
       </section>
@@ -228,6 +234,7 @@ xhost -local:</pre>
         <h2>Privacy</h2>
         <p>No account, no ads, no tracking. PintDex never goes online, and on Android it doesn&rsquo;t even have internet permission. Your beers, photos and settings stay on your device, and backups go only where you save them.</p>
         <p>The source is public under the <a href="https://github.com/Kaya0Hz/PintDex/blob/main/LICENSE" rel="noopener">MIT License</a>, so you can check for yourself.</p>
+        <p>This is about the app. For this website, see <a href="privacy.html">website privacy</a>.</p>
       </section>
 
     </article>
@@ -246,6 +253,7 @@ xhost -local:</pre>
           <li><a href="index.html">Home</a></li>
           <li><a href="download.html">Download</a></li>
           <li><a href="docs.html">Docs</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
         </ul>
       </div>
       <div>
@@ -262,7 +270,8 @@ xhost -local:</pre>
       PintDex is open source under the MIT License. It bundles the fonts
       <a href="https://github.com/Kaya0Hz/PintDex/blob/main/assets/fonts/Black_Ops_One/OFL.txt" rel="noopener">Black Ops One</a> (SIL Open Font License 1.1) and
       <a href="https://github.com/Kaya0Hz/PintDex/blob/main/assets/fonts/Special_Elite/LICENSE.txt" rel="noopener">Special Elite</a> (Apache License 2.0), which this site uses too.<br>
-      This website uses Plausible Analytics: no cookies, no personal data. The app itself never goes online.
+      This website counts visits with Plausible Analytics: no cookies, and no personal data is stored.
+      <a href="privacy.html">Website privacy</a>. The app itself never goes online.
     </p>
   </div>
 </footer>
