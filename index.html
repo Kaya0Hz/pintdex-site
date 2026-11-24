@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -12,6 +12,7 @@
   <link rel="preload" href="assets/fonts/BlackOpsOne-Regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/SpecialElite-Regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.className = "js";</script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -71,17 +72,17 @@
       <div class="wrap">
         <h2 id="how-title" class="spray">Snap. Score. Shelve.</h2>
         <ol class="steps">
-          <li class="panel">
+          <li class="panel reveal">
             <img src="assets/img/i-camera.webp" width="56" height="56" alt="">
             <h3>Snap the label</h3>
             <p>Take a photo of the can or bottle and frame it yourself. No photo? PintDex gives it a can of its own.</p>
           </li>
-          <li class="panel panel-green">
+          <li class="panel panel-green reveal">
             <img src="assets/img/i-trophy.webp" width="56" height="56" alt="">
             <h3>Score the pour</h3>
             <p>Five ratings, up to three flavors, plus brewery, style, ABV, IBU and your own notes.</p>
           </li>
-          <li class="panel">
+          <li class="panel reveal">
             <img src="assets/img/i-drink.webp" width="56" height="56" alt="">
             <h3>Build your shelf</h3>
             <p>Every beer becomes a collectible card. Log each drink with one tap and watch the shelf grow.</p>
@@ -90,74 +91,86 @@
       </div>
     </section>
 
-    <!-- FEATURES -->
-    <section id="features" class="section" aria-labelledby="features-title">
+    <!-- FEATURES: scroll tour. Without JS, with reduced motion, or on short screens it shows as a plain list. -->
+    <section id="features" class="section tour" aria-labelledby="features-title">
       <div class="wrap">
         <h2 id="features-title" class="spray spray-purple">What's on the shelf</h2>
-
-        <article class="feature">
-          <div class="feature-art duo" aria-hidden="true">
-            <div class="phone"><img src="assets/img/card_front.webp" width="540" height="1200" alt=""></div>
-            <div class="phone"><img src="assets/img/card_back.webp" width="540" height="1200" alt=""></div>
+      </div>
+      <div class="tour-track" style="--steps: 6">
+        <div class="tour-stage wrap">
+          <div class="tour-device" aria-hidden="true">
+            <div class="phone tour-phone">
+              <div class="tour-screen">
+                <img class="shot" data-step="0" src="assets/img/shelf.webp" width="540" height="1200" alt="">
+                <img class="shot shot-front" data-step="1" src="assets/img/card_front.webp" width="540" height="1200" alt="">
+                <img class="shot shot-back" data-step="2" src="assets/img/card_back.webp" width="540" height="1200" alt="">
+                <img class="shot" data-step="3" src="assets/img/edit_beer.webp" width="540" height="1200" alt="">
+                <img class="shot" data-step="4" src="assets/img/stats.webp" width="540" height="1200" alt="">
+                <img class="shot" data-step="5" src="assets/img/settings.webp" width="540" height="1200" alt="">
+              </div>
+            </div>
           </div>
-          <div class="feature-copy">
-            <p class="kicker">01 · Cards</p>
-            <h3>Pick it up. Flip it over.</h3>
-            <p>Tap a card to pick it off the shelf, flip it for the full scorecard, then swipe it back where it belongs. On Linux, just click to flip.</p>
-            <ul class="ticks">
-              <li>One or two cards across on a phone, up to five on a desktop</li>
-              <li>Sort by newest, oldest, rating or name</li>
-              <li>Favorites, search and type filters</li>
-            </ul>
+          <div class="tour-copy">
+            <div class="tour-dots" role="group" aria-label="Tour steps"></div>
+            <ol class="tour-steps">
+              <li class="tour-step" data-step="0">
+                <img class="step-shot" src="assets/img/shelf.webp" width="540" height="1200" alt="The PintDex shelf of beer cards" loading="lazy">
+                <div>
+                  <p class="kicker">01 · Shelf</p>
+                  <h3>Your whole shelf.</h3>
+                  <p>Every beer you try becomes a card. One or two across on a phone, up to five on a desktop. Favorites, search and type filters find any beer fast.</p>
+                </div>
+              </li>
+              <li class="tour-step" data-step="1">
+                <img class="step-shot" src="assets/img/card_front.webp" width="540" height="1200" alt="A beer card picked up to read it" loading="lazy">
+                <div>
+                  <p class="kicker">02 · Cards</p>
+                  <h3>Pick it up.</h3>
+                  <p>Tap a card to pick it off the shelf and read it up close: type, ABV, IBU, brewery, flavors, your drinks and your score.</p>
+                </div>
+              </li>
+              <li class="tour-step" data-step="2">
+                <img class="step-shot" src="assets/img/card_back.webp" width="540" height="1200" alt="The back of a beer card with the scorecard" loading="lazy">
+                <div>
+                  <p class="kicker">03 · Scorecard</p>
+                  <h3>Flip it over.</h3>
+                  <p>Flip the card for the full scorecard, then swipe it back onto the shelf. On Linux, just click a card to flip it.</p>
+                </div>
+              </li>
+              <li class="tour-step" data-step="3">
+                <img class="step-shot" src="assets/img/edit_beer.webp" width="540" height="1200" alt="Editing a beer" loading="lazy">
+                <div>
+                  <p class="kicker">04 · Logging</p>
+                  <h3>Every drink counts.</h3>
+                  <p>Log a drink with one tap, or add past drinks on any day. Give each beer a label photo you frame yourself, five ratings, up to three flavors, and where, when and for how much you bought it.</p>
+                </div>
+              </li>
+              <li class="tour-step" data-step="4">
+                <img class="step-shot" src="assets/img/stats.webp" width="540" height="1200" alt="The Stats page" loading="lazy">
+                <div>
+                  <p class="kicker">05 · Stats</p>
+                  <h3>Know your taste.</h3>
+                  <p>Drinks over time, spending, your taste, top flavors, types, breweries, where you buy, and your top beers.</p>
+                </div>
+              </li>
+              <li class="tour-step" data-step="5">
+                <img class="step-shot" src="assets/img/settings.webp" width="540" height="1200" alt="Settings" loading="lazy">
+                <div>
+                  <p class="kicker">06 · Settings</p>
+                  <h3>Make it yours.</h3>
+                  <p>Date style, currency, ml or oz, haptics, reduce motion, new beer defaults, saved places and more.</p>
+                </div>
+              </li>
+            </ol>
           </div>
-        </article>
-
-        <article class="feature flip">
-          <div class="feature-art" aria-hidden="true">
-            <div class="phone"><img src="assets/img/edit_beer.webp" width="540" height="1200" alt=""></div>
-            <img class="float f4" src="assets/img/f-tropical.webp" width="160" height="160" alt="">
-          </div>
-          <div class="feature-copy">
-            <p class="kicker">02 · Logging</p>
-            <h3>Every drink counts.</h3>
-            <p>Log a drink with one tap, or add past drinks on any day. Keep track of where and when you bought it, and what it cost.</p>
-            <ul class="ticks">
-              <li>Label photo you frame yourself</li>
-              <li>Five ratings and up to three flavors</li>
-              <li>Brewery, style, ABV, IBU and notes</li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="feature">
-          <div class="feature-art" aria-hidden="true">
-            <div class="phone"><img src="assets/img/stats.webp" width="540" height="1200" alt=""></div>
-            <img class="float f5" src="assets/img/f-coffee.webp" width="160" height="160" alt="">
-          </div>
-          <div class="feature-copy">
-            <p class="kicker">03 · Stats</p>
-            <h3>Know your taste.</h3>
-            <p>See what you really drink: drinks over time, spending, your taste, top flavors, types, breweries, where you buy, and your top beers.</p>
-          </div>
-        </article>
-
-        <article class="feature flip">
-          <div class="feature-art" aria-hidden="true">
-            <div class="phone"><img src="assets/img/settings.webp" width="540" height="1200" alt=""></div>
-          </div>
-          <div class="feature-copy">
-            <p class="kicker">04 · Settings</p>
-            <h3>Make it yours.</h3>
-            <p>Date style, currency, ml or oz, haptics, reduce motion, new beer defaults, saved places and more.</p>
-          </div>
-        </article>
+        </div>
       </div>
     </section>
 
     <!-- PRIVACY -->
     <section id="privacy" class="section" aria-labelledby="privacy-title">
       <div class="wrap">
-        <div class="panel privacy">
+        <div class="panel privacy reveal">
           <h2 id="privacy-title" class="spray">Your beers stay yours.</h2>
           <p class="privacy-lead">PintDex never goes online. On Android it doesn't even have internet permission. Your beers, photos and settings stay on your device.</p>
           <ul class="stamps">
@@ -180,7 +193,7 @@
         <h2 id="download-title" class="spray spray-purple">Get PintDex</h2>
         <p class="section-sub">Free, open source, version 1.0.0.</p>
         <div class="dl-grid">
-          <div class="panel dl">
+          <div class="panel dl reveal">
             <h3>Android</h3>
             <p>Download the APK from GitHub and open it on your phone. Android will ask you to allow installs from your browser or file app.</p>
             <a class="btn btn-spray" href="https://github.com/Kaya0Hz/PintDex/releases/latest">
@@ -188,12 +201,12 @@
               Download APK
             </a>
           </div>
-          <div class="panel panel-green dl dl-soon">
+          <div class="panel panel-green dl dl-soon reveal">
             <h3>F-Droid</h3>
             <p>PintDex is on its way to F-Droid, the free and open source app store.</p>
             <span class="btn btn-disabled" aria-disabled="true">Coming soon</span>
           </div>
-          <div class="panel dl">
+          <div class="panel dl reveal">
             <h3>Linux</h3>
             <p>Runs in Docker with an X11 or XWayland display.</p>
             <div class="code">
@@ -229,19 +242,6 @@ xhost -local:</code></pre>
     </div>
   </footer>
 
-  <script>
-    // Only enhancement: copy button for the Docker command. Page works without it.
-    document.querySelectorAll('.code').forEach(function (box) {
-      var btn = box.querySelector('.copy');
-      if (!navigator.clipboard) return;
-      btn.hidden = false;
-      btn.addEventListener('click', function () {
-        navigator.clipboard.writeText(box.querySelector('code').textContent).then(function () {
-          btn.textContent = 'Copied!';
-          setTimeout(function () { btn.textContent = 'Copy'; }, 1600);
-        });
-      });
-    });
-  </script>
+  <script src="site.js" defer></script>
 </body>
 </html>
