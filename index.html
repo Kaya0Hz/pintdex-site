@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>document.documentElement.className = "js";</script>
 <title>PintDex: a private beer journal for Android and Linux</title>
-<meta name="description" content="PintDex is an offline beer journal for Android and Linux. Every beer you try becomes a card on your shelf with your photo and ratings. You don&rsquo;t need an account, and there are no ads.">
+<meta name="description" content="An offline beer journal for Android and Linux. Each beer you log gets a card on your shelf, with your photo, scores and notes. Free and open source.">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#0a090b">
 <link rel="icon" href="assets/img/favicon.ico" sizes="any">
@@ -16,7 +16,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PintDex">
 <meta property="og:title" content="PintDex: a private beer journal for Android and Linux">
-<meta property="og:description" content="PintDex is an offline beer journal for Android and Linux. Every beer you try becomes a card on your shelf with your photo and ratings. You don&rsquo;t need an account, and there are no ads.">
+<meta property="og:description" content="An offline beer journal for Android and Linux. Each beer you log gets a card on your shelf, with your photo, scores and notes. Free and open source.">
 <meta property="og:image" content="https://pintdex.com/assets/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -55,16 +55,14 @@
       <div>
         <span class="tag tag--green">Offline beer journal</span>
         <h1 class="hero-logo"><img src="assets/img/logo.webp" width="900" height="444" alt="PintDex" fetchpriority="high"></h1>
-        <p class="lede">PintDex is a private beer journal for Android and Linux. Every beer you try becomes a card on your shelf, with your photo of the label and your ratings.</p>
+        <p class="lede">PintDex is a beer journal for Android and Linux. Each beer you log gets its own card on your shelf, with your photo of the label and your scores.</p>
         <div class="btn-row">
           <a class="btn btn--green plausible-event-name=Download+APK+hero" href="https://github.com/Kaya0Hz/PintDex/releases/latest" rel="noopener">Get the Android app</a>
           <a class="btn btn--ghost" href="download.html">All downloads</a>
         </div>
         <ul class="chips" aria-label="Highlights">
-          <li>Free</li>
-          <li>Open source</li>
+          <li>Free and open source</li>
           <li>Works offline</li>
-          <li>No account needed</li>
         </ul>
       </div>
       <div class="hero-visual">
@@ -107,9 +105,9 @@
           </div>
           <ol class="tour-dots" aria-label="App tour steps">
             <li><button type="button" data-tour-dot aria-label="Step 1: The shelf" title="The shelf"><span></span></button></li>
-            <li><button type="button" data-tour-dot aria-label="Step 2: The cards" title="The cards"><span></span></button></li>
+            <li><button type="button" data-tour-dot aria-label="Step 2: Cards" title="Cards"><span></span></button></li>
             <li><button type="button" data-tour-dot aria-label="Step 3: Stats" title="Stats"><span></span></button></li>
-            <li><button type="button" data-tour-dot aria-label="Step 4: Add a beer" title="Add a beer"><span></span></button></li>
+            <li><button type="button" data-tour-dot aria-label="Step 4: Editor" title="Editor"><span></span></button></li>
           </ol>
           <span class="fl" aria-hidden="true" style="left:6%;top:12%;--s:58px;--d:-2s;--t:6s"><img src="assets/flavors/hop.webp" width="64" height="64" alt=""></span>
           <span class="fl" aria-hidden="true" style="right:6%;bottom:26%;--s:58px;--d:-4s;--t:7s"><img src="assets/flavors/tart.webp" width="64" height="64" alt=""></span>
@@ -117,47 +115,31 @@
 
         <ol class="tour-steps">
           <li class="tour-step is-active">
-            <span class="tag">Step 1: The shelf</span>
+            <span class="tag">The shelf</span>
             <h2>A wall of beer cards</h2>
-            <p class="lede">Every beer you&rsquo;ve tried is a collectible card, newest first.</p>
-            <ul class="ticks">
-              <li>Show one or two cards across, or a full wall on a wide screen.</li>
-              <li>Sort by newest, 10 to 1, A to Z or oldest first, and PintDex remembers your choice.</li>
-              <li>Mark favorites with the heart, search, and filter by type.</li>
-            </ul>
+            <p class="lede">Every beer you log gets a card, and the newest one goes on top.</p>
+            <p>You can sort by score, name or date instead, and PintDex keeps whatever you pick. A phone shows one or two cards per row, and a wide Linux window fits up to five.</p>
+            <p class="muted">When the shelf gets long, use search, the type filters, or the heart to show only favorites.</p>
           </li>
           <li class="tour-step">
-            <span class="tag tag--green">Step 2: The cards</span>
-            <h2>Beer cards with two sides</h2>
-            <p class="lede">The front has the basics and the back has the scorecard. Tap the card or the flip button to turn it over.</p>
-            <ul class="ticks">
-              <li>The front shows the photo, type, ABV, IBU, brewery, last drink and up to three flavors.</li>
-              <li>The back shows the five ratings, purchase info, notes and your last five drinks.</li>
-              <li>Tap DRINK to log a drink.</li>
-            </ul>
-            <p class="muted">On Android, tapping a card lifts it into a big copy over the darkened shelf. On the Linux desktop, a click flips it in place. Screenshots show sample data.</p>
+            <span class="tag tag--green">Cards</span>
+            <h2>Flip it over</h2>
+            <p class="lede">The front has the photo, brewery, ABV, IBU and up to three flavors. Your scores, notes, purchase details and last five drinks are on the back.</p>
+            <p>Tap the card or the flip button to try it. DRINK on the card logs another drink.</p>
+            <p class="muted">On Android, a tapped card first lifts up over the dimmed shelf. On Linux it flips where it is. The screenshots use sample data.</p>
           </li>
           <li class="tour-step">
-            <span class="tag">Step 3: Stats</span>
+            <span class="tag">Stats</span>
             <h2>Cellar pulse</h2>
             <p class="lede">See what you drink and how much you spend.</p>
-            <ul class="ticks ticks--purple">
-              <li>Beers, drinks, favorites and your average score, plus highlights like most drunk and top favorite.</li>
-              <li>Drinks per month for the last year, and spending.</li>
-              <li>Your taste: average sweet, bitter, body and acidity, and top flavors.</li>
-              <li>Types, top breweries, where you buy, and your top beers.</li>
-            </ul>
-            <p class="muted">You can hide five of the stats sections in Settings.</p>
+            <p>The Stats page counts your drinks per month over the last year and adds up your spending. It also shows your average scores, favorite flavors, top breweries and the beers you drink most.</p>
+            <p class="muted">Sections you don&rsquo;t want, like spending, can be switched off in Settings.</p>
           </li>
           <li class="tour-step">
-            <span class="tag tag--green">Step 4: Add a beer</span>
+            <span class="tag tag--green">Editor</span>
             <h2>Add a beer</h2>
-            <p class="lede">The editor shows your photo inside the card frame, so you can see how the card will look while you move and zoom the photo.</p>
-            <ul class="ticks">
-              <li>Five ratings, up to three flavors, where you bought it and what it cost.</li>
-              <li>Brewery, style, ABV, IBU, and notes up to 70 characters.</li>
-              <li>Add past drinks on any day, or remove one.</li>
-            </ul>
+            <p class="lede">You line up the photo inside the real card frame, so it looks the same on the shelf.</p>
+            <p>Score it on five scales, pick up to three flavors, and add where you bought it and the price. Drinks you forgot to log can be added for any past day.</p>
           </li>
         </ol>
 
@@ -171,24 +153,23 @@
   <section class="section section--tight" id="more" aria-labelledby="more-title">
     <div class="wrap">
       <div class="section-head section-head--sm reveal">
-        <span class="tag tag--green">And more</span>
         <h2 id="more-title">Also in the app</h2>
       </div>
       <div class="grid">
         <article class="feature reveal">
           <img src="assets/icons/clock.webp" width="64" height="64" alt="" loading="lazy">
           <h3>Backups</h3>
-          <p>Export everything with its photos to a file you choose, restore it on a new phone, or export a CSV for your spreadsheet.</p>
+          <p>Export a backup with all your photos and restore it on a new phone. There&rsquo;s a CSV export too, for spreadsheets.</p>
         </article>
         <article class="feature reveal">
           <img src="assets/icons/mug.webp" width="64" height="64" alt="" loading="lazy">
           <h3>Settings</h3>
-          <p>Choose your date style, currency and ml or fl oz, set how many cards sit across, and switch off haptics or animations.</p>
+          <p>Change the date format, currency and units (ml or fl oz) and the number of cards per row. Haptics and animations can be turned off.</p>
         </article>
         <article class="feature reveal">
           <img src="assets/icons/hops.webp" width="64" height="64" alt="" loading="lazy">
           <h3>Android and Linux</h3>
-          <p>An APK for Android and a Docker image for Linux desktops. Both are on the <a href="download.html">download page</a>.</p>
+          <p>There&rsquo;s an APK for Android and a Docker image for Linux. Both are on the <a href="download.html">download page</a>.</p>
         </article>
       </div>
     </div>
@@ -200,13 +181,7 @@
       <div class="panel reveal">
         <span class="tag tag--green">Privacy</span>
         <h2 style="font-size:clamp(1.6rem,3.4vw,2.4rem)">Your beers stay on your device.</h2>
-        <p class="lede">PintDex never goes online, and the Android app has no internet permission. Beers, photos and settings stay in the app&rsquo;s private storage, and backups go only where you save them.</p>
-        <div class="pillars">
-          <div class="pillar reveal"><strong>Offline</strong><span>No internet permission</span></div>
-          <div class="pillar reveal"><strong>No account</strong><span>Nothing to sign up for</span></div>
-          <div class="pillar reveal"><strong>Ad-free</strong><span>The app tracks nothing</span></div>
-          <div class="pillar reveal"><strong>Open source</strong><span>MIT License</span></div>
-        </div>
+        <p class="lede">PintDex works offline, and the Android app doesn&rsquo;t have internet permission. Your beers and photos stay in the app&rsquo;s own storage, and backups go wherever you save them.</p>
       </div>
     </div>
   </section>
@@ -221,7 +196,7 @@
       </div>
       <div class="reveal">
         <h2>Download PintDex</h2>
-        <p class="lede">Install the Android app, or run it on Linux with Docker. An <span style="white-space:nowrap">F-Droid</span> listing is coming soon.</p>
+        <p class="lede">Get the APK for Android, or run it on Linux with Docker. F-Droid is coming soon.</p>
         <div class="btn-row">
           <a class="btn btn--green plausible-event-name=Download+APK+footer-cta" href="https://github.com/Kaya0Hz/PintDex/releases/latest" rel="noopener">Get the Android app</a>
           <a class="btn btn--purple" href="download.html">Linux &amp; other options</a>
@@ -259,11 +234,10 @@
       </div>
     </div>
     <p class="fine">
-      PintDex is open source under the MIT License. It bundles the fonts
+      PintDex is open source (MIT License). It uses the fonts
       <a href="https://github.com/Kaya0Hz/PintDex/blob/main/assets/fonts/Black_Ops_One/OFL.txt" rel="noopener">Black Ops One</a> (SIL Open Font License 1.1) and
-      <a href="https://github.com/Kaya0Hz/PintDex/blob/main/assets/fonts/Special_Elite/LICENSE.txt" rel="noopener">Special Elite</a> (Apache License 2.0), which this site uses too.<br>
-      This website counts visits with Plausible Analytics, which uses no cookies and stores no personal data.
-      See <a href="privacy.html">website privacy</a>. The app itself never goes online.
+      <a href="https://github.com/Kaya0Hz/PintDex/blob/main/assets/fonts/Special_Elite/LICENSE.txt" rel="noopener">Special Elite</a> (Apache License 2.0), and so does this site.<br>
+      Visits to this site are counted with Plausible, without cookies. Details are on the <a href="privacy.html">privacy page</a>.
     </p>
   </div>
 </footer>
