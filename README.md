@@ -78,7 +78,7 @@ If you change what the site collects or where it is hosted, update `privacy.html
 
 - **New release:** the version and date on download.html ("Current release") and docs.html
   ("Written for version") are typed by hand. The download buttons link to
-  https://github.com/Kaya0Hz/PintDex/releases/latest, so they never go stale.
+  https://github.com/Kaya0Hz/PintDex/releases/latest, so they always point to the newest release.
 - **F-Droid listing goes live:** turn the "Coming soon" card on download.html into a real button
   to the F-Droid page, and update the "coming soon" text on index.html and in the download page
   description. Keep the signature warning.

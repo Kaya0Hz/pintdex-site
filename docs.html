@@ -41,7 +41,7 @@
         <li><a href="index.html#tour">Features</a></li>
         <li><a href="download.html">Download</a></li>
         <li><a href="docs.html" aria-current="page">Docs</a></li>
-        <li><a class="plausible-event-name=GitHub+header" href="https://github.com/Kaya0Hz/PintDex" rel="noopener">GitHub&nbsp;&#8599;</a></li>
+        <li><a class="plausible-event-name=GitHub+header" href="https://github.com/Kaya0Hz/PintDex" rel="noopener">GitHub</a></li>
       </ul>
     </nav>
   </div>
@@ -87,7 +87,7 @@
           <li>Open it on your phone.</li>
           <li>PintDex isn&rsquo;t from the Play Store, so Android will ask you to allow installs from your browser or file app.</li>
         </ol>
-        <div class="note"><strong>GitHub or F-Droid?</strong> Once PintDex is on F-Droid, keep in mind that F-Droid signs its APK with its own key, so the two versions can&rsquo;t update each other. To switch, export a <a href="#backups">backup</a>, uninstall, install the other version and import the backup.</div>
+        <div class="note">F-Droid will sign its version of PintDex with its own key, so the GitHub and F-Droid versions can&rsquo;t update each other. To switch, export a <a href="#backups">backup</a>, uninstall, install the other version and import the backup.</div>
         <h3>Linux (Docker)</h3>
         <p>You need Docker and an X11 or XWayland display. The first line lets the container open a window, and the last line takes that permission back.</p>
         <div class="code has-copy">
@@ -108,22 +108,22 @@ xhost -local:</pre>
         </div>
         <h3>Sorting and finding</h3>
         <ul>
-          <li>Sort by newest (the default), 10 to 1, A&ndash;Z or oldest. PintDex remembers your choice.</li>
+          <li>Sort by newest (the default), 10 to 1, A to Z or oldest. PintDex remembers your choice.</li>
           <li>Heart a beer to make it a favorite, and use the heart to show only favorites.</li>
           <li>Use search and the type filters to narrow a big shelf.</li>
         </ul>
         <h3>Reading a card</h3>
         <ul>
-          <li><strong>Front:</strong> the photo, type, ABV, IBU, brewery, last drink and three flavors.</li>
-          <li><strong>Back:</strong> the five ratings, purchase info, notes and the last five drinks.</li>
-          <li><strong>Android:</strong> tap a card to lift it into a big copy over the darkened shelf. Tap it to flip. Tap outside, swipe it down or go back to put it back.</li>
-          <li><strong>Linux desktop:</strong> click a card to flip it in place.</li>
+          <li>The front shows the photo, type, ABV, IBU, brewery, last drink and up to three flavors.</li>
+          <li>The back shows the five ratings, purchase info, notes and the last five drinks.</li>
+          <li>On Android, tap a card to lift it into a big copy over the darkened shelf. Tap it to flip. Tap outside, swipe it down or go back to put it back.</li>
+          <li>On the Linux desktop, click a card to flip it in place.</li>
         </ul>
       </section>
 
       <section id="add-beer">
         <h2>Add and edit a beer</h2>
-        <p>Tap the big <strong>+</strong> in the bottom bar to add a beer. To change one later, hit EDIT on its card.</p>
+        <p>Tap the big <strong>+</strong> in the bottom bar to add a beer. To change one later, tap EDIT on its card.</p>
         <div class="doc-pair">
           <figure><div class="phone "><img src="assets/shots/4_edit_beer.webp" width="560" height="1244" alt="The Edit Beer screen" ></div><figcaption>Edit Beer.</figcaption></figure>
         </div>
@@ -131,7 +131,7 @@ xhost -local:</pre>
           <tbody>
             <tr><th>Title</th><td>Up to 40 characters.</td></tr>
             <tr><th>Type</th><td>Pick a type chip such as Sour, Ale, Stout, Lager, IPA, Porter, Wheat, Pilsner, Amber or Other, then add your own style text if you like.</td></tr>
-            <tr><th>Photo</th><td>Drag and pinch to frame it. The photo shows through the card&rsquo;s own frame, so what you frame is what the card shows.</td></tr>
+            <tr><th>Photo</th><td>Drag and pinch to position it. The editor shows the photo inside the card frame, so you see how the card will look.</td></tr>
             <tr><th>Details</th><td>Brewery, style, ABV and IBU.</td></tr>
             <tr><th>Notes</th><td>Up to 70 characters.</td></tr>
             <tr><th>Ratings</th><td>Five scores out of ten: sweet, bitter, body, acidity and overall.</td></tr>
@@ -175,7 +175,7 @@ xhost -local:</pre>
       <section id="drinks">
         <h2>Log drinks</h2>
         <ul>
-          <li>Hit <strong>DRINK</strong> on a card to log a drink now. You get a light haptic buzz if haptics are on.</li>
+          <li>Tap <strong>DRINK</strong> on a card to log a drink now. You get a light haptic buzz if haptics are on.</li>
           <li>In Edit beer you can see every drink, add a past drink on any day (the time is optional) or remove one.</li>
           <li>A new beer&rsquo;s first drink is its purchase date if you set one, otherwise the moment you save it.</li>
           <li>Drinks and dates without a time show only the day.</li>
@@ -201,11 +201,11 @@ xhost -local:</pre>
         <h2>Backups and export</h2>
         <p>Because everything stays on your device, a backup is how you keep your shelf safe and how you move it to a new phone.</p>
         <ul>
-          <li><strong>Export:</strong> save a backup, with every photo included, to wherever you choose. On Android that is the &ldquo;Save as&rdquo; screen.</li>
-          <li><strong>Import:</strong> restore a backup. A file that isn&rsquo;t a PintDex backup is refused and changes nothing.</li>
-          <li><strong>Last backup:</strong> the date of your most recent export is shown.</li>
-          <li><strong>Reminders:</strong> the home screen nudges you when it&rsquo;s time again: you have 5 or more beers and no backup yet, 5 new beers since the last one, or 30 days. &ldquo;Later&rdquo; waits a week. You can switch the reminder off in Settings.</li>
-          <li><strong>CSV:</strong> export a spreadsheet of beers, ratings and drinks for Excel or Google Sheets. A CSV isn&rsquo;t a backup: it has no photos and can&rsquo;t be imported.</li>
+          <li>Export saves a backup with all your photos to a place you choose. On Android, you pick the place in the &ldquo;Save as&rdquo; screen.</li>
+          <li>Import restores a backup. If the file isn&rsquo;t a PintDex backup, PintDex refuses it and nothing changes.</li>
+          <li>Settings shows the date of your last backup.</li>
+          <li>The home screen shows a backup reminder once you have 5 or more beers and either no backup yet, 5 beers added since the last backup, or a last backup more than 30 days old. &ldquo;Later&rdquo; hides it for a week, and you can switch the reminder off in Settings.</li>
+          <li>CSV export makes a spreadsheet of your beers, ratings and drinks for Excel or Google Sheets. A CSV isn&rsquo;t a backup. It has no photos and can&rsquo;t be imported.</li>
         </ul>
         <div class="note">Erase all data offers a backup first, then asks you to type <code class="inline">ERASE</code>. Your settings stay.</div>
       </section>
@@ -232,7 +232,7 @@ xhost -local:</pre>
 
       <section id="privacy">
         <h2>Privacy</h2>
-        <p>No account, no ads, no tracking. PintDex never goes online, and on Android it doesn&rsquo;t even have internet permission. Your beers, photos and settings stay on your device, and backups go only where you save them.</p>
+        <p>PintDex doesn&rsquo;t use accounts, ads or tracking. It never goes online, and the Android app has no internet permission. Your beers, photos and settings stay on your device, and backups go only where you save them.</p>
         <p>The source is public under the <a href="https://github.com/Kaya0Hz/PintDex/blob/main/LICENSE" rel="noopener">MIT License</a>, so you can check for yourself.</p>
         <p>This is about the app. For this website, see <a href="privacy.html">website privacy</a>.</p>
       </section>
@@ -270,8 +270,8 @@ xhost -local:</pre>
       PintDex is open source under the MIT License. It bundles the fonts
       <a href="https://github.com/Kaya0Hz/PintDex/blob/main/assets/fonts/Black_Ops_One/OFL.txt" rel="noopener">Black Ops One</a> (SIL Open Font License 1.1) and
       <a href="https://github.com/Kaya0Hz/PintDex/blob/main/assets/fonts/Special_Elite/LICENSE.txt" rel="noopener">Special Elite</a> (Apache License 2.0), which this site uses too.<br>
-      This website counts visits with Plausible Analytics: no cookies, and no personal data is stored.
-      <a href="privacy.html">Website privacy</a>. The app itself never goes online.
+      This website counts visits with Plausible Analytics, which uses no cookies and stores no personal data.
+      See <a href="privacy.html">website privacy</a>. The app itself never goes online.
     </p>
   </div>
 </footer>

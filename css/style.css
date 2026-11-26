@@ -3,7 +3,7 @@
    Palette comes straight from the app's code (lib/widgets/grunge/grunge_assets.dart
    and the screens): neon green #BCF40E, neon purple #983AEC, cream text #F4E2BF.
    Fonts: Black Ops One (headings) + Special Elite (body), same as the app.
-   Dark mode only, on purpose.
+   Dark mode only.
    ========================================================================== */
 
 @font-face {
@@ -760,8 +760,8 @@ table.kv th { width: 34%; color: var(--green); font-weight: 400; }
 
 
 /* ==========================================================================
-   Motion. Everything below is decoration; all of it is switched off for
-   visitors who ask for reduced motion (see the block at the very end).
+   Motion. These animations are turned off for visitors who ask for
+   reduced motion (see the reduced motion block further down).
    ========================================================================== */
 
 /* ---- Floating flavor icons ---- */
@@ -850,7 +850,7 @@ table.kv th { width: 34%; color: var(--green); font-weight: 400; }
   80% { transform: scaleY(1.7); }
 }
 
-/* Offscreen animation costs nothing: main.js flags what is out of view */
+/* main.js adds .anim-off to elements that are out of view, which pauses their animations */
 .anim-off, .anim-off *, .anim-off::after { animation-play-state: paused !important; }
 
 /* ---- Small screens ---- */
@@ -921,7 +921,7 @@ table.kv th { width: 34%; color: var(--green); font-weight: 400; }
   opacity: 0;
   visibility: hidden;
   z-index: 1;
-  /* the leaving screen stays put until the new one has faded in over it: no dip, no movement */
+  /* the old screen stays visible until the new one has faded in over it */
   transition: opacity 0s linear 0.55s, visibility 0s linear 0.55s;
   will-change: opacity;
 }
@@ -996,7 +996,7 @@ table.kv th { width: 34%; color: var(--green); font-weight: 400; }
 }
 .no-js .tour-dots, .no-js .flip-btn-wrap { display: none; }
 
-/* Without JavaScript: no pinning, just show every screenshot in a row */
+/* Without JavaScript the phone isn't pinned and every screenshot is shown in a row */
 .no-js .tour-stage { position: static; height: auto; display: flex; flex-wrap: wrap; gap: 16px; }
 .no-js .tour-phone { height: auto; width: auto; display: flex; flex-wrap: wrap; gap: 16px; }
 .no-js .tour-phone .layer { position: static; opacity: 1; visibility: visible; transform: none; width: 180px; }

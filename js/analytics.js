@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Plausible Analytics (cookie-free, stores no personal data, no consent banner)
+   Plausible Analytics (no cookies, stores no personal data)
 
    The site is set up for pintdex.com. Two ways to load Plausible:
 
