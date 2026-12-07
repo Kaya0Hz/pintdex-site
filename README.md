@@ -49,10 +49,9 @@ Preview locally: `python3 -m http.server` in this folder, then open http://local
 ## Plausible analytics
 
 1. Add `pintdex.com` as a site in Plausible.
-2. `js/analytics.js` already has `PLAUSIBLE_DOMAIN = "pintdex.com"` and loads the classic script
-   with the tagged-events and outbound-links extensions. If Plausible shows you a newer per-site
-   snippet (a script URL ending in `pa-....js`), paste that URL into `PLAUSIBLE_SCRIPT_URL`, and
-   switch on outbound links in Plausible: Site settings > General > Site installation.
+2. `js/analytics.js` loads the per-site script Plausible gave for pintdex.com (`PLAUSIBLE_SCRIPT_URL`).
+   Switch on outbound links in Plausible: Site settings > General > Site installation.
+   If `PLAUSIBLE_SCRIPT_URL` is emptied, it falls back to the classic script for `PLAUSIBLE_DOMAIN`.
 3. Plausible ignores localhost, so local previews send nothing. Set `PLAUSIBLE_DOMAIN = ""` to turn it off.
 4. In Plausible: Site settings > Goals > add these **custom events** to see them in the dashboard:
 

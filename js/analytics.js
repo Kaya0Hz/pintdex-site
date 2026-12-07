@@ -3,17 +3,17 @@
 
    The site is set up for pintdex.com. Two ways to load Plausible:
 
-   1. Classic script (used now): PLAUSIBLE_DOMAIN must match the site exactly
+   1. Classic script (fallback, only used if PLAUSIBLE_SCRIPT_URL is empty):
+      PLAUSIBLE_DOMAIN must match the site exactly
       as you added it in Plausible ("pintdex.com", no https://, no slash).
       It loads the classic script with two extensions switched on:
         tagged-events   -> clicks on elements with a class like
                            "plausible-event-name=Download+APK"
         outbound-links  -> clicks on links that leave the site (GitHub, ...)
 
-   2. Newer per-site script: Plausible may show you a snippet whose script URL
-      ends in your own site id, like https://plausible.io/js/pa-XXXXXXXX.js.
-      To use it, paste that URL into PLAUSIBLE_SCRIPT_URL below. It then
-      replaces the classic script. Outbound link clicks for that script are
+   2. Per-site script (used now): the snippet Plausible gave for pintdex.com,
+      with its script URL in PLAUSIBLE_SCRIPT_URL below. It replaces the
+      classic script. Outbound link clicks for that script are
       switched on in Plausible: Site settings > General > Site installation.
 
    Plausible ignores visits from localhost, so previewing locally sends nothing.
@@ -24,7 +24,7 @@
 
   var PLAUSIBLE_DOMAIN = "pintdex.com";
   var PLAUSIBLE_HOST = "https://plausible.io";
-  var PLAUSIBLE_SCRIPT_URL = ""; // optional: the pa-....js URL from your Plausible snippet
+  var PLAUSIBLE_SCRIPT_URL = "https://plausible.io/js/pa-gZeWjdoPtb4KD2O1xDlZ6.js"; // per-site script from the Plausible snippet
 
   if (!PLAUSIBLE_DOMAIN && !PLAUSIBLE_SCRIPT_URL) {
     return; // analytics off: load nothing, send nothing
