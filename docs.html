@@ -52,7 +52,7 @@
     <div class="wrap">
       <span class="tag">Docs</span>
       <h1>How PintDex works</h1>
-      <p class="lede">Written for version 1.0.0. The <a href="https://github.com/Kaya0Hz/PintDex/blob/main/CHANGELOG.md" rel="noopener">changelog</a> lists what changed in each release.</p>
+      <p class="lede">Written for version 1.1.0. The <a href="https://github.com/Kaya0Hz/PintDex/blob/main/CHANGELOG.md" rel="noopener">changelog</a> lists what changed in each release.</p>
       <div class="hero-floats" aria-hidden="true">
         <span class="fl" aria-hidden="true" style="right:22%;top:6px;--s:62px;--d:-1s;--t:6s"><img src="assets/flavors/citrus.webp" width="64" height="64" alt=""></span>
         <span class="fl" aria-hidden="true" style="right:10%;top:56px;--s:56px;--d:-3s;--t:5.5s"><img src="assets/flavors/hop.webp" width="64" height="64" alt=""></span>
@@ -109,9 +109,16 @@ xhost -local:</pre>
         <h3>Sorting and finding</h3>
         <ul>
           <li>Sort by newest (the default), 10 to 1, A to Z or oldest. PintDex remembers your choice.</li>
-          <li>Heart a beer to make it a favorite, and use the heart to show only favorites.</li>
+          <li>Heart a beer to make it a favorite. The heart in the bottom bar opens the trophy wall.</li>
           <li>Use search and the type filters to narrow a big shelf.</li>
         </ul>
+        <h3>Card colors</h3>
+        <p>Each beer type has its own colors: green for IPA, blue for lager, dark brown for stout and so on. To make every card purple and green, turn off &ldquo;Card colors by type&rdquo; in <a href="#settings">Settings</a>.</p>
+        <h3>The trophy wall</h3>
+        <p>Your favorites hang on a wall, best rated first. The top one gets the crown and the chains.</p>
+        <div class="doc-pair">
+          <figure><div class="phone "><img src="assets/shots/7_favorites.webp" width="560" height="1244" alt="The trophy wall: the best rated favorite under a crown, the others below it" ></div><figcaption>Favorites.</figcaption></figure>
+        </div>
         <h3>Reading a card</h3>
         <ul>
           <li>The front shows the photo, type, ABV, IBU, brewery, last drink and up to three flavors.</li>
@@ -124,52 +131,103 @@ xhost -local:</pre>
       <section id="add-beer">
         <h2>Add and edit a beer</h2>
         <p>Tap the big <strong>+</strong> in the bottom bar to add a beer. To change one later, tap EDIT on its card.</p>
+        <p>You fill in the card itself. Tap a spot to write on a slip of paper, and tap Next to go on to the following one. Flip the card for the scores, purchase info, notes and drinks.</p>
         <div class="doc-pair">
-          <figure><div class="phone "><img src="assets/shots/4_edit_beer.webp" width="560" height="1244" alt="The Edit Beer screen" ></div><figcaption>Edit Beer.</figcaption></figure>
+          <figure><div class="phone "><img src="assets/shots/4_edit_beer.webp" width="560" height="1244" alt="The Edit Beer screen: the card itself, with paint strips for the beer type above it" ></div><figcaption>Edit Beer.</figcaption></figure>
+          <figure><div class="phone "><img src="assets/shots/8_flavors.webp" width="560" height="1244" alt="The flavor pantry: flavors on wooden shelves and three picks in a paddle" ></div><figcaption>Picking flavors.</figcaption></figure>
         </div>
         <table class="kv">
           <tbody>
             <tr><th>Title</th><td>Up to 40 characters.</td></tr>
-            <tr><th>Type</th><td>Pick a type chip such as Sour, Ale, Stout, Lager, IPA, Porter, Wheat, Pilsner, Amber or Other, then add your own style text if you like.</td></tr>
+            <tr><th>Type</th><td>Pick a paint strip: Sour, Ale, Stout, Lager, IPA, Porter, Wheat, Pilsner, Amber or Other. The card takes its colors. You can add your own style text too.</td></tr>
             <tr><th>Photo</th><td>Drag and pinch to position it. The editor shows the photo inside the card frame, so you see how the card will look.</td></tr>
-            <tr><th>Details</th><td>Brewery, style, ABV and IBU.</td></tr>
+            <tr><th>Details</th><td>Brewery, style, ABV and IBU. Breweries you have used before are suggested.</td></tr>
             <tr><th>Notes</th><td>Up to 70 characters.</td></tr>
-            <tr><th>Ratings</th><td>Five scores out of ten: sweet, bitter, body, acidity and overall.</td></tr>
+            <tr><th>Ratings</th><td>Five scores out of ten, set with the mugs on the back: sweet, bitter, body, acidity and overall.</td></tr>
             <tr><th>Flavors</th><td>Up to three.</td></tr>
             <tr><th>Purchase</th><td>Where you bought it (with saved places), purchase date and optional time, serving size and prices.</td></tr>
           </tbody>
         </table>
-        <h3>Flavor badges</h3>
-        <p>Pick up to three per beer. These are all 24:</p>
+        <p>A total cost you enter is what the card and Stats count. Without one, they use the price per unit for each drink.</p>
+        <h3>Flavors</h3>
+        <p>Pick up to three per beer. They stand on the shelves of a pantry, and your picks sit in a tasting paddle at the top. These are all 57:</p>
+        <h4>Fruit</h4>
         <ul class="flavors flavors--static">
+          <li><img src="assets/flavors/apple.webp" width="56" height="56" alt="" loading="lazy">Apple</li>
           <li><img src="assets/flavors/banana.webp" width="56" height="56" alt="" loading="lazy">Banana</li>
+          <li><img src="assets/flavors/berry.webp" width="56" height="56" alt="" loading="lazy">Berry</li>
+          <li><img src="assets/flavors/cherry.webp" width="56" height="56" alt="" loading="lazy">Cherry</li>
+          <li><img src="assets/flavors/citrus.webp" width="56" height="56" alt="" loading="lazy">Citrus</li>
+          <li><img src="assets/flavors/dark_fruit.webp" width="56" height="56" alt="" loading="lazy">Dark fruit</li>
+          <li><img src="assets/flavors/fruity.webp" width="56" height="56" alt="" loading="lazy">Fruity</li>
+          <li><img src="assets/flavors/grapefruit.webp" width="56" height="56" alt="" loading="lazy">Grapefruit</li>
+          <li><img src="assets/flavors/lime.webp" width="56" height="56" alt="" loading="lazy">Lime</li>
+          <li><img src="assets/flavors/mango.webp" width="56" height="56" alt="" loading="lazy">Mango</li>
+          <li><img src="assets/flavors/passion_fruit.webp" width="56" height="56" alt="" loading="lazy">Passion fruit</li>
+          <li><img src="assets/flavors/pear.webp" width="56" height="56" alt="" loading="lazy">Pear</li>
+          <li><img src="assets/flavors/stone_fruit.webp" width="56" height="56" alt="" loading="lazy">Stone fruit</li>
+          <li><img src="assets/flavors/tart.webp" width="56" height="56" alt="" loading="lazy">Tart</li>
+          <li><img src="assets/flavors/tropical.webp" width="56" height="56" alt="" loading="lazy">Tropical</li>
+          <li><img src="assets/flavors/vinous.webp" width="56" height="56" alt="" loading="lazy">Vinous</li>
+          <li><img src="assets/flavors/watermelon.webp" width="56" height="56" alt="" loading="lazy">Watermelon</li>
+        </ul>
+        <h4>Sweet</h4>
+        <ul class="flavors flavors--static">
+          <li><img src="assets/flavors/bubblegum.webp" width="56" height="56" alt="" loading="lazy">Bubblegum</li>
+          <li><img src="assets/flavors/caramel.webp" width="56" height="56" alt="" loading="lazy">Caramel</li>
+          <li><img src="assets/flavors/chocolate.webp" width="56" height="56" alt="" loading="lazy">Chocolate</li>
+          <li><img src="assets/flavors/creamy.webp" width="56" height="56" alt="" loading="lazy">Creamy</li>
+          <li><img src="assets/flavors/honey.webp" width="56" height="56" alt="" loading="lazy">Honey</li>
+          <li><img src="assets/flavors/licorice.webp" width="56" height="56" alt="" loading="lazy">Licorice</li>
+          <li><img src="assets/flavors/maple.webp" width="56" height="56" alt="" loading="lazy">Maple</li>
+          <li><img src="assets/flavors/marshmallow.webp" width="56" height="56" alt="" loading="lazy">Marshmallow</li>
+          <li><img src="assets/flavors/vanilla.webp" width="56" height="56" alt="" loading="lazy">Vanilla</li>
+        </ul>
+        <h4>Malt &amp; roast</h4>
+        <ul class="flavors flavors--static">
           <li><img src="assets/flavors/biscuit.webp" width="56" height="56" alt="" loading="lazy">Biscuit</li>
           <li><img src="assets/flavors/bready.webp" width="56" height="56" alt="" loading="lazy">Bready</li>
-          <li><img src="assets/flavors/caramel.webp" width="56" height="56" alt="" loading="lazy">Caramel</li>
-          <li><img src="assets/flavors/cherry.webp" width="56" height="56" alt="" loading="lazy">Cherry</li>
-          <li><img src="assets/flavors/chocolate.webp" width="56" height="56" alt="" loading="lazy">Chocolate</li>
-          <li><img src="assets/flavors/citrus.webp" width="56" height="56" alt="" loading="lazy">Citrus</li>
-          <li><img src="assets/flavors/coconut.webp" width="56" height="56" alt="" loading="lazy">Coconut</li>
           <li><img src="assets/flavors/coffee.webp" width="56" height="56" alt="" loading="lazy">Coffee</li>
-          <li><img src="assets/flavors/earthy.webp" width="56" height="56" alt="" loading="lazy">Earthy</li>
-          <li><img src="assets/flavors/floral.webp" width="56" height="56" alt="" loading="lazy">Floral</li>
-          <li><img src="assets/flavors/fruity.webp" width="56" height="56" alt="" loading="lazy">Fruity</li>
-          <li><img src="assets/flavors/herbal.webp" width="56" height="56" alt="" loading="lazy">Herbal</li>
-          <li><img src="assets/flavors/honey.webp" width="56" height="56" alt="" loading="lazy">Honey</li>
-          <li><img src="assets/flavors/hop.webp" width="56" height="56" alt="" loading="lazy">Hop</li>
+          <li><img src="assets/flavors/corn.webp" width="56" height="56" alt="" loading="lazy">Corn</li>
+          <li><img src="assets/flavors/oat.webp" width="56" height="56" alt="" loading="lazy">Oat</li>
+          <li><img src="assets/flavors/roasty.webp" width="56" height="56" alt="" loading="lazy">Roasty</li>
+          <li><img src="assets/flavors/wheat.webp" width="56" height="56" alt="" loading="lazy">Wheat</li>
+        </ul>
+        <h4>Nuts &amp; wood</h4>
+        <ul class="flavors flavors--static">
+          <li><img src="assets/flavors/bourbon.webp" width="56" height="56" alt="" loading="lazy">Bourbon</li>
+          <li><img src="assets/flavors/coconut.webp" width="56" height="56" alt="" loading="lazy">Coconut</li>
+          <li><img src="assets/flavors/nutty.webp" width="56" height="56" alt="" loading="lazy">Nutty</li>
           <li><img src="assets/flavors/oak.webp" width="56" height="56" alt="" loading="lazy">Oak</li>
           <li><img src="assets/flavors/peanut.webp" width="56" height="56" alt="" loading="lazy">Peanut</li>
           <li><img src="assets/flavors/pine.webp" width="56" height="56" alt="" loading="lazy">Pine</li>
           <li><img src="assets/flavors/smokey.webp" width="56" height="56" alt="" loading="lazy">Smokey</li>
-          <li><img src="assets/flavors/spicy.webp" width="56" height="56" alt="" loading="lazy">Spicy</li>
-          <li><img src="assets/flavors/tart.webp" width="56" height="56" alt="" loading="lazy">Tart</li>
-          <li><img src="assets/flavors/tropical.webp" width="56" height="56" alt="" loading="lazy">Tropical</li>
-          <li><img src="assets/flavors/vanilla.webp" width="56" height="56" alt="" loading="lazy">Vanilla</li>
-          <li><img src="assets/flavors/wheat.webp" width="56" height="56" alt="" loading="lazy">Wheat</li>
         </ul>
-        <p>A total cost you enter is what the card and Stats count. Without one, they use the price per unit for each drink.</p>
+        <h4>Spice</h4>
+        <ul class="flavors flavors--static">
+          <li><img src="assets/flavors/cinnamon.webp" width="56" height="56" alt="" loading="lazy">Cinnamon</li>
+          <li><img src="assets/flavors/clove.webp" width="56" height="56" alt="" loading="lazy">Clove</li>
+          <li><img src="assets/flavors/coriander.webp" width="56" height="56" alt="" loading="lazy">Coriander</li>
+          <li><img src="assets/flavors/ginger.webp" width="56" height="56" alt="" loading="lazy">Ginger</li>
+          <li><img src="assets/flavors/nutmeg.webp" width="56" height="56" alt="" loading="lazy">Nutmeg</li>
+          <li><img src="assets/flavors/pepper.webp" width="56" height="56" alt="" loading="lazy">Pepper</li>
+          <li><img src="assets/flavors/pumpkin.webp" width="56" height="56" alt="" loading="lazy">Pumpkin</li>
+          <li><img src="assets/flavors/salt.webp" width="56" height="56" alt="" loading="lazy">Salt</li>
+          <li><img src="assets/flavors/spicy.webp" width="56" height="56" alt="" loading="lazy">Spicy</li>
+        </ul>
+        <h4>Plants &amp; funk</h4>
+        <ul class="flavors flavors--static">
+          <li><img src="assets/flavors/cucumber.webp" width="56" height="56" alt="" loading="lazy">Cucumber</li>
+          <li><img src="assets/flavors/earthy.webp" width="56" height="56" alt="" loading="lazy">Earthy</li>
+          <li><img src="assets/flavors/floral.webp" width="56" height="56" alt="" loading="lazy">Floral</li>
+          <li><img src="assets/flavors/funky.webp" width="56" height="56" alt="" loading="lazy">Funky</li>
+          <li><img src="assets/flavors/herbal.webp" width="56" height="56" alt="" loading="lazy">Herbal</li>
+          <li><img src="assets/flavors/hibiscus.webp" width="56" height="56" alt="" loading="lazy">Hibiscus</li>
+          <li><img src="assets/flavors/hop.webp" width="56" height="56" alt="" loading="lazy">Hop</li>
+          <li><img src="assets/flavors/juniper.webp" width="56" height="56" alt="" loading="lazy">Juniper</li>
+        </ul>
         <h3>Delete a beer</h3>
-        <p>Use Delete in Edit beer. PintDex asks you to confirm. It removes the app&rsquo;s own copy of the photo and never the one in your gallery.</p>
+        <p>Use &ldquo;Delete beer&rdquo; at the top of Edit beer. PintDex asks you to confirm. It removes the app&rsquo;s own copy of the photo and never the one in your gallery.</p>
       </section>
 
       <section id="drinks">
@@ -188,7 +246,7 @@ xhost -local:</pre>
           <figure><div class="phone "><img src="assets/shots/5_stats.webp" width="560" height="1244" alt="The Stats page" ></div><figcaption>Stats.</figcaption></figure>
         </div>
         <ul>
-          <li>A summary line and at-a-glance numbers: beers, drinks, favorites and average score, with a rating bar.</li>
+          <li>A chalkboard with tally marks for your drinks, beers and favorites, plus your average score and a rating bar.</li>
           <li>Highlights: most drunk, last drink, top favorite and unique breweries.</li>
           <li>Drinks per month for the last year, and spending.</li>
           <li>Your taste: average sweet, bitter, body and acidity, and your top flavors.</li>
@@ -218,13 +276,13 @@ xhost -local:</pre>
         <table class="kv">
           <tbody>
             <tr><th>Shelf</th><td>Cards across, sort order, and whether to open on Favorites.</td></tr>
-            <tr><th>Cards &amp; dates</th><td>Date style (&ldquo;1 Oct 2026&rdquo; or &ldquo;Oct 1, 2026&rdquo;), currency (dollar, euro, pound, yen or kr), and ml or US fl oz. Times follow your phone&rsquo;s 24-hour setting.</td></tr>
+            <tr><th>Cards &amp; dates</th><td>Card colors by type, date style (&ldquo;1 Oct 2026&rdquo; or &ldquo;Oct 1, 2026&rdquo;), currency (dollar, euro, pound, yen or kr), and ml or US fl oz. Times follow your phone&rsquo;s 24-hour setting.</td></tr>
             <tr><th>Feel</th><td>Haptic buzz, reduce motion, home tips and the home slogan (new each launch, keep one, or off).</td></tr>
             <tr><th>Stats</th><td>Show or hide drinks over time, spending, your taste, types &amp; breweries, and where you buy.</td></tr>
             <tr><th>New beer defaults</th><td>Serving size and &ldquo;Bought at&rdquo;.</td></tr>
             <tr><th>Saved places</th><td>Rename (this also renames them on your beers) or delete.</td></tr>
             <tr><th>Backup</th><td>Export and import a backup, the backup reminder switch, and CSV export.</td></tr>
-            <tr><th>About</th><td>Version, release notes and licenses.</td></tr>
+            <tr><th>About</th><td>Version and release notes. The licenses are behind the small line at the bottom of Settings.</td></tr>
             <tr><th>Danger zone</th><td>Erase all data. Your settings stay.</td></tr>
           </tbody>
         </table>

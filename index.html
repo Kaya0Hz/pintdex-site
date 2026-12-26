@@ -69,7 +69,7 @@
       <div class="phone-stack" role="group" aria-label="Screenshots of PintDex: the shelf, a beer card and the stats page">
         <div class="phone p-left"><img src="assets/shots/2_card_front.webp" width="560" height="1244" alt="A beer card picked up to read: Sunset Hazy IPA with its photo, flavors, drink count and rating" loading="eager"></div>
         <div class="phone p-main"><img src="assets/shots/1_shelf.webp" width="560" height="1244" alt="The PintDex shelf: beer cards on a dark wall, with counters for beers, drinks and favorites" loading="eager" fetchpriority="high"></div>
-        <div class="phone p-right"><img src="assets/shots/5_stats.webp" width="560" height="1244" alt="The Stats page with a summary, at-a-glance numbers and highlights" loading="eager"></div>
+        <div class="phone p-right"><img src="assets/shots/5_stats.webp" width="560" height="1244" alt="The Stats page: a chalkboard with tally marks, and highlights below" loading="eager"></div>
         <span class="fl" aria-hidden="true" style="left:0;top:2%;--s:68px;--d:-1s;--t:6.5s"><img src="assets/flavors/citrus.webp" width="64" height="64" alt=""></span>
         <span class="fl" aria-hidden="true" style="left:0;bottom:6%;--s:60px;--d:-2s;--t:7s"><img src="assets/flavors/cherry.webp" width="64" height="64" alt=""></span>
         <span class="fl" aria-hidden="true" style="right:0;bottom:2%;--s:70px;--d:-4s;--t:6s"><img src="assets/flavors/tropical.webp" width="64" height="64" alt=""></span>
@@ -100,14 +100,18 @@
               </div>
               <div class="flip-btn-wrap"><button class="btn btn--purple btn--sm" type="button" data-flip-btn aria-pressed="false"><span>Flip the card</span></button></div>
             </div>
-            <div class="layer" data-layer aria-hidden="true"><div class="phone "><img src="assets/shots/5_stats.webp" width="560" height="1244" alt="The Stats page: Cellar Pulse summary, At a glance counters and Highlights" ></div></div>
-            <div class="layer" data-layer aria-hidden="true"><div class="phone "><img src="assets/shots/4_edit_beer.webp" width="560" height="1244" alt="The Edit Beer screen: title, type chips, brewery, style, ABV, IBU and notes" ></div></div>
+            <div class="layer" data-layer aria-hidden="true"><div class="phone "><img src="assets/shots/4_edit_beer.webp" width="560" height="1244" alt="The Edit Beer screen: the card itself, with paint strips for the beer type above it" ></div></div>
+            <div class="layer" data-layer aria-hidden="true"><div class="phone "><img src="assets/shots/8_flavors.webp" width="560" height="1244" alt="The flavor pantry: flavors on wooden shelves, with orange, pineapple and hop in a tasting paddle" ></div></div>
+            <div class="layer" data-layer aria-hidden="true"><div class="phone "><img src="assets/shots/7_favorites.webp" width="560" height="1244" alt="The trophy wall: Midnight Stout under a crown between two laurels, with the next favorites below" ></div></div>
+            <div class="layer" data-layer aria-hidden="true"><div class="phone "><img src="assets/shots/5_stats.webp" width="560" height="1244" alt="The Stats page: a chalkboard with tally marks for drinks, beers and favorites, and Highlights below" ></div></div>
           </div>
           <ol class="tour-dots" aria-label="App tour steps">
             <li><button type="button" data-tour-dot aria-label="Step 1: The shelf" title="The shelf"><span></span></button></li>
             <li><button type="button" data-tour-dot aria-label="Step 2: Cards" title="Cards"><span></span></button></li>
-            <li><button type="button" data-tour-dot aria-label="Step 3: Stats" title="Stats"><span></span></button></li>
-            <li><button type="button" data-tour-dot aria-label="Step 4: Editor" title="Editor"><span></span></button></li>
+            <li><button type="button" data-tour-dot aria-label="Step 3: Add a beer" title="Add a beer"><span></span></button></li>
+            <li><button type="button" data-tour-dot aria-label="Step 4: Flavors" title="Flavors"><span></span></button></li>
+            <li><button type="button" data-tour-dot aria-label="Step 5: Trophy wall" title="Trophy wall"><span></span></button></li>
+            <li><button type="button" data-tour-dot aria-label="Step 6: Stats" title="Stats"><span></span></button></li>
           </ol>
           <span class="fl" aria-hidden="true" style="left:6%;top:12%;--s:58px;--d:-2s;--t:6s"><img src="assets/flavors/hop.webp" width="64" height="64" alt=""></span>
           <span class="fl" aria-hidden="true" style="right:6%;bottom:26%;--s:58px;--d:-4s;--t:7s"><img src="assets/flavors/tart.webp" width="64" height="64" alt=""></span>
@@ -117,9 +121,9 @@
           <li class="tour-step is-active">
             <span class="tag">The shelf</span>
             <h2>A wall of beer cards</h2>
-            <p class="lede">Every beer you log gets a card, and the newest one goes on top.</p>
-            <p>You can sort by score, name or date instead, and PintDex keeps whatever you pick. A phone shows one or two cards per row, and a wide Linux window fits up to five.</p>
-            <p class="muted">When the shelf gets long, use search, the type filters, or the heart to show only favorites.</p>
+            <p class="lede">Every beer you log gets a card in the colors of its type, like green for IPA and blue for lager.</p>
+            <p>The newest goes on top. You can sort by score, name or oldest instead, and PintDex keeps whatever you pick. A phone shows one or two cards per row, and a wide Linux window fits up to five.</p>
+            <p class="muted">When the shelf gets long, use search and the type filters.</p>
           </li>
           <li class="tour-step">
             <span class="tag tag--green">Cards</span>
@@ -129,17 +133,29 @@
             <p class="muted">On Android, a tapped card first lifts up over the dimmed shelf. On Linux it flips where it is. The screenshots use sample data.</p>
           </li>
           <li class="tour-step">
-            <span class="tag">Stats</span>
-            <h2>Cellar pulse</h2>
-            <p class="lede">See what you drink and how much you spend.</p>
-            <p>The Stats page counts your drinks per month over the last year and adds up your spending. It also shows your average scores, favorite flavors, top breweries and the beers you drink most.</p>
-            <p class="muted">Sections you don&rsquo;t want, like spending, can be switched off in Settings.</p>
+            <span class="tag">Add a beer</span>
+            <h2>Fill in the card itself</h2>
+            <p class="lede">Pick a type and the card takes its colors. Tap a spot to fill it in, and line up the photo right in its frame.</p>
+            <p>Flip the card to score it with the mugs and add notes, the price and where you bought it. Drinks you forgot to log can be added for any past day.</p>
           </li>
           <li class="tour-step">
-            <span class="tag tag--green">Editor</span>
-            <h2>Add a beer</h2>
-            <p class="lede">You line up the photo inside the real card frame, so it looks the same on the shelf.</p>
-            <p>Score it on five scales, pick up to three flavors, and add where you bought it and the price. Drinks you forgot to log can be added for any past day.</p>
+            <span class="tag tag--green">Flavors</span>
+            <h2>A pantry with 57 flavors</h2>
+            <p class="lede">Pick up to three. They sit in a tasting paddle while you look around.</p>
+            <p>You&rsquo;ll find everything from citrus and coffee to bourbon, hibiscus and marshmallow.</p>
+          </li>
+          <li class="tour-step">
+            <span class="tag">Favorites</span>
+            <h2>The trophy wall</h2>
+            <p class="lede">Heart a beer and it goes on the wall. Your best rated one hangs on chains, under the crown.</p>
+            <p>The rest hang below it in order of score.</p>
+          </li>
+          <li class="tour-step">
+            <span class="tag tag--green">Stats</span>
+            <h2>Chalk it up</h2>
+            <p class="lede">A pub chalkboard keeps the tally of your drinks, beers and favorites.</p>
+            <p>Below it you&rsquo;ll find your drinks per month over the last year, your spending, average scores, favorite flavors, top breweries and the beers you drink most.</p>
+            <p class="muted">Sections you don&rsquo;t want, like spending, can be switched off in Settings.</p>
           </li>
         </ol>
 
@@ -164,7 +180,7 @@
         <article class="feature reveal">
           <img src="assets/icons/mug.webp" width="64" height="64" alt="" loading="lazy">
           <h3>Settings</h3>
-          <p>Change the date format, currency and units (ml or fl oz) and the number of cards per row. Haptics and animations can be turned off.</p>
+          <p>Change the card colors, date format, currency and units (ml or fl oz) and the number of cards per row. Haptics and animations can be turned off.</p>
         </article>
         <article class="feature reveal">
           <img src="assets/icons/hops.webp" width="64" height="64" alt="" loading="lazy">
