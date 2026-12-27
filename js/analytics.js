@@ -16,7 +16,7 @@
       classic script. Outbound link clicks for that script are
       switched on in Plausible: Site settings > General > Site installation.
 
-   Plausible ignores visits from localhost, so previewing locally sends nothing.
+   It only runs on pintdex.com, so previewing anywhere else sends nothing.
    Set PLAUSIBLE_DOMAIN to "" to switch analytics off completely.
    ========================================================================== */
 (function () {
@@ -25,6 +25,9 @@
   var PLAUSIBLE_DOMAIN = "pintdex.com";
   var PLAUSIBLE_HOST = "https://plausible.io";
   var PLAUSIBLE_SCRIPT_URL = "https://plausible.io/js/pa-gZeWjdoPtb4KD2O1xDlZ6.js"; // per-site script from the Plausible snippet
+
+  // Count real visits only: previews on another address load nothing
+  if (!/^(www\.)?pintdex\.com$/.test(location.hostname)) return;
 
   if (!PLAUSIBLE_DOMAIN && !PLAUSIBLE_SCRIPT_URL) {
     return; // analytics off: load nothing, send nothing
@@ -45,7 +48,7 @@
       function (options) {
         window.plausible.o = options || {};
       };
-    window.plausible.init();
+    window.plausible.init({ formSubmissions: false }); // "Make a card" is a demo, so its form is not counted
     s.async = true;
     s.src = PLAUSIBLE_SCRIPT_URL;
   } else {

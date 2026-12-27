@@ -1,0 +1,5 @@
+/* The painted wall behind every page */
+html{background:#0a090b}
+body::before{content:"";position:fixed;inset:0;z-index:-1;
+  background:radial-gradient(ellipse at 50% 45%,rgba(10,9,11,.82) 0%,rgba(10,9,11,.45) 50%,rgba(10,9,11,.12) 100%),url(../assets/img/bg-wall.webp) 50% 0/cover no-repeat,#0a090b}
+@media(max-width:760px){body::before{background-image:radial-gradient(ellipse at 50% 45%,rgba(10,9,11,.82) 0%,rgba(10,9,11,.45) 50%,rgba(10,9,11,.12) 100%),url(../assets/img/bg-wall-phone.webp)}}

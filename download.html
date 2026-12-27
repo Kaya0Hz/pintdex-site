@@ -1,175 +1,83 @@
 <!DOCTYPE html>
-<html lang="en" class="no-js">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>document.documentElement.className = "js";</script>
 <title>Download PintDex for Android and Linux</title>
 <meta name="description" content="Download the PintDex APK for Android from GitHub Releases, run it on Linux with Docker, or build it from source. F-Droid is coming soon.">
-<meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#0a090b">
-<link rel="icon" href="assets/img/favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
-<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="canonical" href="https://pintdex.com/download.html">
 <meta property="og:url" content="https://pintdex.com/download.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PintDex">
 <meta property="og:title" content="Download PintDex for Android and Linux">
 <meta property="og:description" content="Download the PintDex APK for Android from GitHub Releases, run it on Linux with Docker, or build it from source. F-Droid is coming soon.">
-<meta property="og:image" content="https://pintdex.com/assets/img/og.jpg">
+<meta property="og:image" content="https://pintdex.com/assets/img/link-preview.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The PintDex logo next to two hanging beer cards">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0a090b">
+<link rel="icon" href="assets/img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/BlackOpsOne-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/SpecialElite-Regular.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/wall.css">
+<link rel="stylesheet" href="css/pages.css">
 <script src="js/analytics.js" defer></script>
-<script src="js/main.js" defer></script>
+<script src="js/pages.js" defer></script>
 </head>
 <body>
-<svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute"><filter id="rough" x="-5%" y="-10%" width="110%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.035 0.1" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="7" xChannelSelector="R" yChannelSelector="G"/></filter><filter id="rough-sm" x="-8%" y="-20%" width="116%" height="140%"><feTurbulence type="fractalNoise" baseFrequency="0.06 0.18" numOctaves="2" seed="9" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3.5" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
-<a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="index.html" aria-label="PintDex home"><img src="assets/img/logo.webp" width="126" height="62" alt="PintDex"></a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
-    </button>
-    <nav aria-label="Main">
-      <ul class="nav-links" id="site-nav">
-        <li><a href="index.html#tour">Features</a></li>
-        <li><a href="download.html" aria-current="page">Download</a></li>
-        <li><a href="docs.html">Docs</a></li>
-        <li><a class="plausible-event-name=GitHub+header" href="https://github.com/Kaya0Hz/PintDex" rel="noopener">GitHub</a></li>
-      </ul>
-    </nav>
-  </div>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute">
+  <filter id="spray" x="-5%" y="-10%" width="110%" height="120%">
+    <feTurbulence type="fractalNoise" baseFrequency=".05" numOctaves="2" seed="3" result="edge"/>
+    <feDisplacementMap in="SourceGraphic" in2="edge" scale="3" result="rough"/>
+    <feTurbulence type="fractalNoise" baseFrequency=".55" numOctaves="3" seed="8"/>
+    <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  5 0 0 0 -1.35" result="wear"/>
+    <feComposite in="rough" in2="wear" operator="in"/>
+  </filter>
+</svg>
+<header class="top">
+  <a href="index.html" aria-label="PintDex home"><img src="assets/img/logo-s.webp" width="780" height="384" alt="PintDex"></a>
+  <nav aria-label="Main"><a class="g" aria-current="page" href="download.html">Download</a><a class="p" href="docs.html">Docs</a><a class="g plausible-event-name=GitHub+header" href="https://github.com/Kaya0Hz/PintDex">GitHub</a><a class="p" href="privacy.html">Privacy</a></nav>
 </header>
-
 <main id="main">
-  <section class="page-hero">
-    <div class="wrap">
-      <span class="tag tag--green">Download</span>
-      <h1>Get PintDex</h1>
-      <p class="lede">The current version is <strong>1.1.1</strong>, released 26 Dec 2026. <a href="https://github.com/Kaya0Hz/PintDex/blob/main/CHANGELOG.md" rel="noopener">See what&rsquo;s new</a>.</p>
-      <div class="hero-floats" aria-hidden="true">
-        <span class="fl" aria-hidden="true" style="right:22%;top:6px;--s:62px;--d:-1s;--t:6s"><img src="assets/flavors/citrus.webp" width="64" height="64" alt=""></span>
-        <span class="fl" aria-hidden="true" style="right:10%;top:56px;--s:56px;--d:-3s;--t:5.5s"><img src="assets/flavors/hop.webp" width="64" height="64" alt=""></span>
-        <span class="fl" aria-hidden="true" style="right:2%;top:2px;--s:58px;--d:-2s;--t:7s"><img src="assets/flavors/cherry.webp" width="64" height="64" alt=""></span>
-        <span class="fl" aria-hidden="true" style="right:16%;top:132px;--s:64px;--d:-4s;--t:6.5s"><img src="assets/flavors/tropical.webp" width="64" height="64" alt=""></span>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" style="padding-top:20px">
-    <div class="wrap dl-grid">
-
-      <article class="dl-card reveal">
-        <div class="panel">
-          <span class="badge">Android</span>
-          <h2>APK from GitHub</h2>
-          <ol class="steps">
+<div class="intro"><h1>Get PintDex</h1>
+      <p>The current version is <strong>1.1.1</strong>, released 26 Dec 2026. <a href="https://github.com/Kaya0Hz/PintDex/blob/main/CHANGELOG.md" rel="noopener">See what&rsquo;s new</a>.</p></div>
+<div class="ways">
+  <section class="android" id="android">
+    <div class="paper"><h2>Android</h2><ol>
             <li>Download the latest APK from the Releases page.</li>
             <li>Open it on your phone.</li>
             <li>Android will ask you to allow installs from your browser or file app.</li>
-          </ol>
-          <p class="muted">PintDex isn&rsquo;t on the Play Store, which is why Android asks.</p>
-          <div class="btn-row">
-            <a class="btn btn--green plausible-event-name=Download+APK" href="https://github.com/Kaya0Hz/PintDex/releases/latest" rel="noopener">Download APK</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="dl-card reveal">
-        <div class="panel panel--purple">
-          <span class="badge">Linux</span>
-          <h2>Docker</h2>
-          <p>You need Docker and an X11 or XWayland display. <code class="inline">xhost</code> lets the container open a window, and the last line takes that permission back.</p>
-          <div class="code has-copy">
-            <button class="copy" type="button" data-copy="docker-cmd" aria-label="Copy the Docker commands">Copy</button>
-<pre id="docker-cmd">xhost +local:
-docker run --rm --init -e DISPLAY=$DISPLAY -v /tmp/.X11-unix:/tmp/.X11-unix -v pintdex-data:/data ghcr.io/kaya0hz/pintdex:latest
-xhost -local:</pre>
-          </div>
-          <p class="muted">Your beers live in the <code class="inline">pintdex-data</code> volume. The container draws in software, so it can feel slower than a native app.</p>
-        </div>
-      </article>
-
-      <article class="dl-card is-soon reveal">
-        <div class="panel">
-          <span class="badge badge--soon">Coming soon</span>
-          <h2>F-Droid</h2>
-          <p>PintDex has been submitted to F-Droid. Until it is listed, install the APK from GitHub.</p>
-          <p class="muted">F-Droid signs its APK with its own key, so the F-Droid and GitHub versions can&rsquo;t update each other. To switch, export a backup, uninstall, install the other version and import the backup.</p>
-          <p class="muted">To hear when it is listed, watch the repository on GitHub.</p>
-          <div class="btn-row">
-            <a class="btn btn--ghost btn--sm plausible-event-name=GitHub+watch+fdroid" href="https://github.com/Kaya0Hz/PintDex" rel="noopener">PintDex on GitHub</a>
-          </div>
-        </div>
-      </article>
-
-    </div>
+          </ol></div>
+    <a class="strip plausible-event-name=Download+APK" href="https://github.com/Kaya0Hz/PintDex/releases/latest" rel="noopener">Download APK</a>
+    <p class="quiet">PintDex isn&rsquo;t on the Play Store, which is why Android asks.</p>
   </section>
-
-  <img class="divider reveal" src="assets/img/divider.webp" width="1200" height="75" alt="" loading="lazy">
-
-  <section class="section" id="build">
-    <div class="wrap split">
-      <div>
-        <span class="tag">Build from source</span>
-        <h2>Build it yourself</h2>
-        <p>You need <a href="https://docs.flutter.dev/get-started/install" rel="noopener">Flutter</a> 3.27.4 (the version the project&rsquo;s CI uses). Linux also needs the desktop toolchain (<code class="inline">clang</code>, <code class="inline">cmake</code>, <code class="inline">ninja</code> and the GTK 3 development files), and Android needs the Android SDK.</p>
-        <p>Full details are in the <a class="plausible-event-name=README+link" href="https://github.com/Kaya0Hz/PintDex/blob/main/README.md" rel="noopener">README</a>.</p>
-      </div>
-      <div class="code" style="margin:0">
-<pre>flutter pub get
-flutter run -d linux    # Linux desktop
-flutter run -d android  # Android device or emulator
-flutter test</pre>
-      </div>
-    </div>
+  <section class="linux board" id="linux">
+    <h2>Linux</h2>
+    <p>You need Docker and an X11 or XWayland display. <code>xhost</code> lets the container open a window, and the last line takes that permission back.</p>
+    <div class="cmd"><pre><span>xhost +local:</span><span>docker run --rm --init -e DISPLAY=$DISPLAY -v /tmp/.X11-unix:/tmp/.X11-unix -v pintdex-data:/data ghcr.io/kaya0hz/pintdex:latest</span><span>xhost -local:</span></pre><button class="copy" type="button" aria-label="Copy the Docker commands">Copy</button></div>
+    <p class="quiet">Your beers live in the <code>pintdex-data</code> volume. The container draws in software, so it can feel slower than a native app.</p>
   </section>
-
-  <section class="section" style="padding-top:0">
-    <div class="wrap">
-      <div class="note">To move to a new phone, export a backup from Settings, copy the file to the new phone and import it there. Photos are included. See <a href="docs.html#backups">how backups work</a>.</div>
-    </div>
+</div>
+<div class="later">
+  <section id="fdroid"><h2>F-Droid, coming soon</h2>
+    <p>PintDex has been submitted to F-Droid. Until it is listed, install the APK from GitHub.</p><p class="quiet">F-Droid signs its APK with its own key, so the F-Droid and GitHub versions can&rsquo;t update each other. To switch, export a backup, uninstall, install the other version and import the backup.</p><p class="quiet">To hear when it is listed, watch the repository on GitHub.</p>
+    <p><a class="plausible-event-name=GitHub+watch+fdroid" href="https://github.com/Kaya0Hz/PintDex" rel="noopener">PintDex on GitHub</a></p>
   </section>
+  <section id="build"><h2>Build it yourself</h2>
+    <p>You need <a href="https://docs.flutter.dev/get-started/install" rel="noopener">Flutter</a> 3.27.4 (the version the project&rsquo;s CI uses). Linux also needs the desktop toolchain (<code>clang</code>, <code>cmake</code>, <code>ninja</code> and the GTK 3 development files), and Android needs the Android SDK.</p><p>Full details are in the <a class="plausible-event-name=README+link" href="https://github.com/Kaya0Hz/PintDex/blob/main/README.md" rel="noopener">README</a>.</p>
+    <div class="board" style="margin-top:24px"><div class="cmd" style="margin:0"><pre><span>flutter pub get</span><span>flutter run -d linux<i>    # Linux desktop</i></span><span>flutter run -d android<i>  # Android device or emulator</i></span><span>flutter test</span></pre></div></div>
+  </section>
+</div>
+<div class="paper slip move"><p>To move to a new phone, export a backup from Settings, copy the file to the new phone and import it there. Photos are included. See <a href="docs.html#backups">how backups work</a>.</p></div>
 </main>
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="footer-grid">
-      <div>
-        <img class="f-logo" src="assets/img/logo.webp" width="126" height="62" alt="PintDex" loading="lazy">
-        <p class="muted">One shelf to rule them all.<br>A private beer journal for Android and Linux.</p>
-      </div>
-      <div>
-        <h2>Site</h2>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="download.html">Download</a></li>
-          <li><a href="docs.html">Docs</a></li>
-          <li><a href="privacy.html">Privacy</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2>Project</h2>
-        <ul>
-          <li><a href="https://github.com/Kaya0Hz/PintDex" rel="noopener">Source code on GitHub</a></li>
-          <li><a href="https://github.com/Kaya0Hz/PintDex/releases" rel="noopener">Releases</a></li>
-          <li><a href="https://github.com/Kaya0Hz/PintDex/blob/main/CHANGELOG.md" rel="noopener">Changelog</a></li>
-          <li><a href="https://github.com/Kaya0Hz/PintDex/blob/main/LICENSE" rel="noopener">MIT License</a></li>
-        </ul>
-      </div>
-    </div>
-    <p class="fine">
-      PintDex is open source (MIT License). It uses the fonts
-      <a href="https://github.com/Kaya0Hz/PintDex/blob/main/assets/fonts/Black_Ops_One/OFL.txt" rel="noopener">Black Ops One</a> (SIL Open Font License 1.1) and
-      <a href="https://github.com/Kaya0Hz/PintDex/blob/main/assets/fonts/Special_Elite/LICENSE.txt" rel="noopener">Special Elite</a> (Apache License 2.0), and so does this site.<br>
-      Visits to this site are counted with Plausible, without cookies. Details are on the <a href="privacy.html">privacy page</a>.
-    </p>
-  </div>
+<footer>
+  <p>PintDex is open source under the <a href="https://github.com/Kaya0Hz/PintDex/blob/main/LICENSE">MIT License</a>. Fonts: <a href="https://github.com/Kaya0Hz/PintDex/blob/main/assets/fonts/Black_Ops_One/OFL.txt">Black Ops One</a> and <a href="https://github.com/Kaya0Hz/PintDex/blob/main/assets/fonts/Special_Elite/LICENSE.txt">Special Elite</a>.</p>
+  <p>Visits are counted with Plausible, without cookies. See <a href="privacy.html">Privacy</a>.</p>
 </footer>
 </body>
 </html>

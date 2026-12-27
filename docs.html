@@ -1,69 +1,53 @@
 <!DOCTYPE html>
-<html lang="en" class="no-js">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>document.documentElement.className = "js";</script>
 <title>PintDex docs: install, add beers, stats and backups</title>
 <meta name="description" content="How to install PintDex, add and rate beers, log drinks, read your stats, back up your shelf and change settings.">
-<meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#0a090b">
-<link rel="icon" href="assets/img/favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
-<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="canonical" href="https://pintdex.com/docs.html">
 <meta property="og:url" content="https://pintdex.com/docs.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PintDex">
 <meta property="og:title" content="PintDex docs: install, add beers, stats and backups">
 <meta property="og:description" content="How to install PintDex, add and rate beers, log drinks, read your stats, back up your shelf and change settings.">
-<meta property="og:image" content="https://pintdex.com/assets/img/og.jpg">
+<meta property="og:image" content="https://pintdex.com/assets/img/link-preview.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The PintDex logo next to two hanging beer cards">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0a090b">
+<link rel="icon" href="assets/img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/BlackOpsOne-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/SpecialElite-Regular.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/wall.css">
+<link rel="stylesheet" href="css/pages.css">
 <script src="js/analytics.js" defer></script>
-<script src="js/main.js" defer></script>
+<script src="js/pages.js" defer></script>
 </head>
 <body>
-<svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute"><filter id="rough" x="-5%" y="-10%" width="110%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.035 0.1" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="7" xChannelSelector="R" yChannelSelector="G"/></filter><filter id="rough-sm" x="-8%" y="-20%" width="116%" height="140%"><feTurbulence type="fractalNoise" baseFrequency="0.06 0.18" numOctaves="2" seed="9" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3.5" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
-<a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="index.html" aria-label="PintDex home"><img src="assets/img/logo.webp" width="126" height="62" alt="PintDex"></a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
-    </button>
-    <nav aria-label="Main">
-      <ul class="nav-links" id="site-nav">
-        <li><a href="index.html#tour">Features</a></li>
-        <li><a href="download.html">Download</a></li>
-        <li><a href="docs.html" aria-current="page">Docs</a></li>
-        <li><a class="plausible-event-name=GitHub+header" href="https://github.com/Kaya0Hz/PintDex" rel="noopener">GitHub</a></li>
-      </ul>
-    </nav>
-  </div>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute">
+  <filter id="spray" x="-5%" y="-10%" width="110%" height="120%">
+    <feTurbulence type="fractalNoise" baseFrequency=".05" numOctaves="2" seed="3" result="edge"/>
+    <feDisplacementMap in="SourceGraphic" in2="edge" scale="3" result="rough"/>
+    <feTurbulence type="fractalNoise" baseFrequency=".55" numOctaves="3" seed="8"/>
+    <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  5 0 0 0 -1.35" result="wear"/>
+    <feComposite in="rough" in2="wear" operator="in"/>
+  </filter>
+</svg>
+<header class="top">
+  <a href="index.html" aria-label="PintDex home"><img src="assets/img/logo-s.webp" width="780" height="384" alt="PintDex"></a>
+  <nav aria-label="Main"><a class="g" href="download.html">Download</a><a class="p" aria-current="page" href="docs.html">Docs</a><a class="g plausible-event-name=GitHub+header" href="https://github.com/Kaya0Hz/PintDex">GitHub</a><a class="p" href="privacy.html">Privacy</a></nav>
 </header>
-
 <main id="main">
-  <section class="page-hero">
-    <div class="wrap">
-      <span class="tag">Docs</span>
-      <h1>How PintDex works</h1>
-      <p class="lede">Written for version 1.1.1. The <a href="https://github.com/Kaya0Hz/PintDex/blob/main/CHANGELOG.md" rel="noopener">changelog</a> lists what changed in each release.</p>
-      <div class="hero-floats" aria-hidden="true">
-        <span class="fl" aria-hidden="true" style="right:22%;top:6px;--s:62px;--d:-1s;--t:6s"><img src="assets/flavors/citrus.webp" width="64" height="64" alt=""></span>
-        <span class="fl" aria-hidden="true" style="right:10%;top:56px;--s:56px;--d:-3s;--t:5.5s"><img src="assets/flavors/hop.webp" width="64" height="64" alt=""></span>
-        <span class="fl" aria-hidden="true" style="right:2%;top:2px;--s:58px;--d:-2s;--t:7s"><img src="assets/flavors/cherry.webp" width="64" height="64" alt=""></span>
-        <span class="fl" aria-hidden="true" style="right:16%;top:132px;--s:64px;--d:-4s;--t:6.5s"><img src="assets/flavors/tropical.webp" width="64" height="64" alt=""></span>
-      </div>
-    </div>
-  </section>
-
-  <div class="wrap docs">
-    <nav class="toc" aria-label="On this page">
+<div class="intro"><h1>How PintDex works</h1>
+      <p>Written for version 1.1.1. The <a href="https://github.com/Kaya0Hz/PintDex/blob/main/CHANGELOG.md" rel="noopener">changelog</a> lists what changed in each release.</p></div>
+<div class="docs">
+<nav class="toc" aria-label="On this page">
       <h2>On this page</h2>
       <ol>
         <li><a href="#install">Install</a></li>
@@ -76,13 +60,12 @@
         <li><a href="#privacy">Privacy</a></li>
       </ol>
     </nav>
-
-    <article class="doc-body">
+<article class="read">
 
       <section id="install">
         <h2>Install</h2>
         <h3>Android</h3>
-        <ol class="steps">
+        <ol>
           <li>Download the latest APK from the <a href="https://github.com/Kaya0Hz/PintDex/releases" rel="noopener">Releases page</a>.</li>
           <li>Open it on your phone.</li>
           <li>PintDex isn&rsquo;t from the Play Store, so Android will ask you to allow installs from your browser or file app.</li>
@@ -90,21 +73,16 @@
         <div class="note">F-Droid will sign its version of PintDex with its own key, so the GitHub and F-Droid versions can&rsquo;t update each other. To switch, export a <a href="#backups">backup</a>, uninstall, install the other version and import the backup.</div>
         <h3>Linux (Docker)</h3>
         <p>You need Docker and an X11 or XWayland display. The first line lets the container open a window, and the last line takes that permission back.</p>
-        <div class="code has-copy">
-          <button class="copy" type="button" data-copy="docker-cmd" aria-label="Copy the Docker commands">Copy</button>
-<pre id="docker-cmd">xhost +local:
-docker run --rm --init -e DISPLAY=$DISPLAY -v /tmp/.X11-unix:/tmp/.X11-unix -v pintdex-data:/data ghcr.io/kaya0hz/pintdex:latest
-xhost -local:</pre>
-        </div>
-        <p>Your beers are kept in the <code class="inline">pintdex-data</code> volume. The container draws in software, so it can feel slower than a native app. More options are on the <a href="download.html">download page</a>.</p>
+        <div class="board"><div class="cmd"><pre><span>xhost +local:</span><span>docker run --rm --init -e DISPLAY=$DISPLAY -v /tmp/.X11-unix:/tmp/.X11-unix -v pintdex-data:/data ghcr.io/kaya0hz/pintdex:latest</span><span>xhost -local:</span></pre><button class="copy" type="button" aria-label="Copy the Docker commands">Copy</button></div></div>
+        <p>Your beers are kept in the <code>pintdex-data</code> volume. The container draws in software, so it can feel slower than a native app. More options are on the <a href="download.html">download page</a>.</p>
       </section>
 
       <section id="shelf">
         <h2>The shelf and cards</h2>
         <p>Your beers live on a shelf of cards. On a phone you can show one or two across, and on a wide window such as the Linux desktop you get a full wall, three to five across.</p>
         <div class="doc-pair">
-          <figure><div class="phone "><img src="assets/shots/1_shelf.webp" width="560" height="1244" alt="The shelf of beer cards, two across" ></div><figcaption>The shelf, two cards across.</figcaption></figure>
-          <figure><div class="phone "><img src="assets/shots/3_card_back.webp" width="560" height="1244" alt="The back of a beer card with the scorecard" ></div><figcaption>The back of a card.</figcaption></figure>
+          <figure><img src="assets/shots/1_shelf.webp" width="560" height="1244" alt="The shelf of beer cards, two across" loading="lazy"><figcaption>The shelf, two cards across.</figcaption></figure>
+          <figure><img src="assets/shots/3_card_back.webp" width="560" height="1244" alt="The back of a beer card with the scorecard" loading="lazy"><figcaption>The back of a card.</figcaption></figure>
         </div>
         <h3>Sorting and finding</h3>
         <ul>
@@ -117,7 +95,7 @@ xhost -local:</pre>
         <h3>The trophy wall</h3>
         <p>Your favorites hang on a wall, best rated first. The top one gets the crown and the chains.</p>
         <div class="doc-pair">
-          <figure><div class="phone "><img src="assets/shots/7_favorites.webp" width="560" height="1244" alt="The trophy wall: the best rated favorite under a crown, the others below it" ></div><figcaption>Favorites.</figcaption></figure>
+          <figure><img src="assets/shots/7_favorites.webp" width="560" height="1244" alt="The trophy wall: the best rated favorite under a crown, the others below it" loading="lazy"><figcaption>Favorites.</figcaption></figure>
         </div>
         <h3>Reading a card</h3>
         <ul>
@@ -133,8 +111,8 @@ xhost -local:</pre>
         <p>Tap the big <strong>+</strong> in the bottom bar to add a beer. To change one later, tap EDIT on its card.</p>
         <p>You fill in the card itself. Tap a spot to write on a slip of paper, and tap Next to go on to the following one. Flip the card for the scores, purchase info, notes and drinks.</p>
         <div class="doc-pair">
-          <figure><div class="phone "><img src="assets/shots/4_edit_beer.webp" width="560" height="1244" alt="The Edit Beer screen: the card itself, with paint strips for the beer type above it" ></div><figcaption>Edit Beer.</figcaption></figure>
-          <figure><div class="phone "><img src="assets/shots/8_flavors.webp" width="560" height="1244" alt="The flavor pantry: flavors on dark shelves and three picks in a paddle" ></div><figcaption>Picking flavors.</figcaption></figure>
+          <figure><img src="assets/shots/4_edit_beer.webp" width="560" height="1244" alt="The Edit Beer screen: the card itself, with paint strips for the beer type above it" loading="lazy"><figcaption>Edit Beer.</figcaption></figure>
+          <figure><img src="assets/shots/8_flavors.webp" width="560" height="1244" alt="The flavor pantry: flavors on dark shelves and three picks in a paddle" loading="lazy"><figcaption>Picking flavors.</figcaption></figure>
         </div>
         <table class="kv">
           <tbody>
@@ -152,7 +130,7 @@ xhost -local:</pre>
         <h3>Flavors</h3>
         <p>Pick up to three per beer. They stand on the shelves of a pantry, and your picks sit in a tasting paddle at the top. These are all 57:</p>
         <h4>Fruit</h4>
-        <ul class="flavors flavors--static">
+        <ul class="flavors">
           <li><img src="assets/flavors/apple.webp" width="56" height="56" alt="" loading="lazy">Apple</li>
           <li><img src="assets/flavors/banana.webp" width="56" height="56" alt="" loading="lazy">Banana</li>
           <li><img src="assets/flavors/berry.webp" width="56" height="56" alt="" loading="lazy">Berry</li>
@@ -172,7 +150,7 @@ xhost -local:</pre>
           <li><img src="assets/flavors/watermelon.webp" width="56" height="56" alt="" loading="lazy">Watermelon</li>
         </ul>
         <h4>Sweet</h4>
-        <ul class="flavors flavors--static">
+        <ul class="flavors">
           <li><img src="assets/flavors/bubblegum.webp" width="56" height="56" alt="" loading="lazy">Bubblegum</li>
           <li><img src="assets/flavors/caramel.webp" width="56" height="56" alt="" loading="lazy">Caramel</li>
           <li><img src="assets/flavors/chocolate.webp" width="56" height="56" alt="" loading="lazy">Chocolate</li>
@@ -184,7 +162,7 @@ xhost -local:</pre>
           <li><img src="assets/flavors/vanilla.webp" width="56" height="56" alt="" loading="lazy">Vanilla</li>
         </ul>
         <h4>Malt &amp; roast</h4>
-        <ul class="flavors flavors--static">
+        <ul class="flavors">
           <li><img src="assets/flavors/biscuit.webp" width="56" height="56" alt="" loading="lazy">Biscuit</li>
           <li><img src="assets/flavors/bready.webp" width="56" height="56" alt="" loading="lazy">Bready</li>
           <li><img src="assets/flavors/coffee.webp" width="56" height="56" alt="" loading="lazy">Coffee</li>
@@ -194,7 +172,7 @@ xhost -local:</pre>
           <li><img src="assets/flavors/wheat.webp" width="56" height="56" alt="" loading="lazy">Wheat</li>
         </ul>
         <h4>Nuts &amp; wood</h4>
-        <ul class="flavors flavors--static">
+        <ul class="flavors">
           <li><img src="assets/flavors/bourbon.webp" width="56" height="56" alt="" loading="lazy">Bourbon</li>
           <li><img src="assets/flavors/coconut.webp" width="56" height="56" alt="" loading="lazy">Coconut</li>
           <li><img src="assets/flavors/nutty.webp" width="56" height="56" alt="" loading="lazy">Nutty</li>
@@ -204,7 +182,7 @@ xhost -local:</pre>
           <li><img src="assets/flavors/smokey.webp" width="56" height="56" alt="" loading="lazy">Smokey</li>
         </ul>
         <h4>Spice</h4>
-        <ul class="flavors flavors--static">
+        <ul class="flavors">
           <li><img src="assets/flavors/cinnamon.webp" width="56" height="56" alt="" loading="lazy">Cinnamon</li>
           <li><img src="assets/flavors/clove.webp" width="56" height="56" alt="" loading="lazy">Clove</li>
           <li><img src="assets/flavors/coriander.webp" width="56" height="56" alt="" loading="lazy">Coriander</li>
@@ -216,7 +194,7 @@ xhost -local:</pre>
           <li><img src="assets/flavors/spicy.webp" width="56" height="56" alt="" loading="lazy">Spicy</li>
         </ul>
         <h4>Plants &amp; funk</h4>
-        <ul class="flavors flavors--static">
+        <ul class="flavors">
           <li><img src="assets/flavors/cucumber.webp" width="56" height="56" alt="" loading="lazy">Cucumber</li>
           <li><img src="assets/flavors/earthy.webp" width="56" height="56" alt="" loading="lazy">Earthy</li>
           <li><img src="assets/flavors/floral.webp" width="56" height="56" alt="" loading="lazy">Floral</li>
@@ -243,7 +221,7 @@ xhost -local:</pre>
       <section id="stats">
         <h2>Stats</h2>
         <div class="doc-pair">
-          <figure><div class="phone "><img src="assets/shots/5_stats.webp" width="560" height="1244" alt="The Stats page" ></div><figcaption>Stats.</figcaption></figure>
+          <figure><img src="assets/shots/5_stats.webp" width="560" height="1244" alt="The Stats page" loading="lazy"><figcaption>Stats.</figcaption></figure>
         </div>
         <ul>
           <li>A chalkboard with tally marks for your drinks, beers and favorites, plus your average score and a rating bar.</li>
@@ -265,13 +243,13 @@ xhost -local:</pre>
           <li>The home screen shows a backup reminder once you have 5 or more beers and either no backup yet, 5 beers added since the last backup, or a last backup more than 30 days old. &ldquo;Later&rdquo; hides it for a week, and you can switch the reminder off in Settings.</li>
           <li>CSV export makes a spreadsheet of your beers, ratings and drinks for Excel or Google Sheets. A CSV isn&rsquo;t a backup. It has no photos and can&rsquo;t be imported.</li>
         </ul>
-        <div class="note">Erase all data offers a backup first, then asks you to type <code class="inline">ERASE</code>. Your settings stay.</div>
+        <div class="note">Erase all data offers a backup first, then asks you to type <code>ERASE</code>. Your settings stay.</div>
       </section>
 
       <section id="settings">
         <h2>Settings</h2>
         <div class="doc-pair">
-          <figure><div class="phone "><img src="assets/shots/6_settings.webp" width="560" height="1244" alt="The Settings screen" ></div><figcaption>Settings.</figcaption></figure>
+          <figure><img src="assets/shots/6_settings.webp" width="560" height="1244" alt="The Settings screen" loading="lazy"><figcaption>Settings.</figcaption></figure>
         </div>
         <table class="kv">
           <tbody>
@@ -296,41 +274,11 @@ xhost -local:</pre>
       </section>
 
     </article>
-  </div>
+</div>
 </main>
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="footer-grid">
-      <div>
-        <img class="f-logo" src="assets/img/logo.webp" width="126" height="62" alt="PintDex" loading="lazy">
-        <p class="muted">One shelf to rule them all.<br>A private beer journal for Android and Linux.</p>
-      </div>
-      <div>
-        <h2>Site</h2>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="download.html">Download</a></li>
-          <li><a href="docs.html">Docs</a></li>
-          <li><a href="privacy.html">Privacy</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2>Project</h2>
-        <ul>
-          <li><a href="https://github.com/Kaya0Hz/PintDex" rel="noopener">Source code on GitHub</a></li>
-          <li><a href="https://github.com/Kaya0Hz/PintDex/releases" rel="noopener">Releases</a></li>
-          <li><a href="https://github.com/Kaya0Hz/PintDex/blob/main/CHANGELOG.md" rel="noopener">Changelog</a></li>
-          <li><a href="https://github.com/Kaya0Hz/PintDex/blob/main/LICENSE" rel="noopener">MIT License</a></li>
-        </ul>
-      </div>
-    </div>
-    <p class="fine">
-      PintDex is open source (MIT License). It uses the fonts
-      <a href="https://github.com/Kaya0Hz/PintDex/blob/main/assets/fonts/Black_Ops_One/OFL.txt" rel="noopener">Black Ops One</a> (SIL Open Font License 1.1) and
-      <a href="https://github.com/Kaya0Hz/PintDex/blob/main/assets/fonts/Special_Elite/LICENSE.txt" rel="noopener">Special Elite</a> (Apache License 2.0), and so does this site.<br>
-      Visits to this site are counted with Plausible, without cookies. Details are on the <a href="privacy.html">privacy page</a>.
-    </p>
-  </div>
+<footer>
+  <p>PintDex is open source under the <a href="https://github.com/Kaya0Hz/PintDex/blob/main/LICENSE">MIT License</a>. Fonts: <a href="https://github.com/Kaya0Hz/PintDex/blob/main/assets/fonts/Black_Ops_One/OFL.txt">Black Ops One</a> and <a href="https://github.com/Kaya0Hz/PintDex/blob/main/assets/fonts/Special_Elite/LICENSE.txt">Special Elite</a>.</p>
+  <p>Visits are counted with Plausible, without cookies. See <a href="privacy.html">Privacy</a>.</p>
 </footer>
 </body>
 </html>

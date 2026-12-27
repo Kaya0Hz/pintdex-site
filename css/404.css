@@ -1,0 +1,33 @@
+/* Page not found: a card for a page that is missing, hanging by one string. Loaded after pages.css. */
+/* everything fits one screen: the card takes the height that is left under the menu */
+.lost{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(20px,5vw,70px);align-items:center;overflow:clip}
+.lost .intro{padding:0 0 6vh}
+.lost .strip{margin-top:clamp(14px,4vh,34px)}
+.oops{--bw:min(400px,38vw,(100svh - 124px)*.478);--u:calc(var(--bw)/420);position:relative;width:var(--bw);height:calc(872*var(--u));margin:8px 0 0 auto;left:-6px;transform-origin:50% 14px;animation:settle 2.6s ease-out}
+@keyframes settle{0%{rotate:-9deg}22%{rotate:6deg}45%{rotate:-3.5deg}68%{rotate:1.8deg}86%{rotate:-.7deg}to{rotate:0deg}}
+.oops>svg{position:absolute;left:0;top:0;width:100%;height:calc(150*var(--u));overflow:visible}
+.oops .nail{position:absolute;left:50%;top:0;width:calc(52*var(--u));margin-left:calc(-26*var(--u))}
+.plank{position:absolute;left:0;top:calc(112*var(--u));width:100%;height:calc(692*var(--u));background:url(../assets/img/front.webp) 0 0/100% 100%;transform-origin:6% 2%;rotate:9deg;filter:drop-shadow(10px 14px 9px #000a)}
+.a{position:absolute;left:calc(var(--l)*var(--u));top:calc(var(--t)*var(--u));width:calc(var(--w)*var(--u));height:calc(var(--h)*var(--u))}
+.mid{display:flex;align-items:center;justify-content:center;white-space:nowrap;line-height:1}
+.name{font-size:calc(42*var(--u));color:#1f1410;-webkit-text-stroke:.5px #1f1410;padding-top:calc(6*var(--u))}
+.hole{background:#070607;box-shadow:inset 0 0 calc(26*var(--u)) #000}
+.facts{display:flex;flex-direction:column;justify-content:center;gap:calc(6*var(--u));font-size:calc(19*var(--u));line-height:1.28}
+.facts dt,.facts dd{display:inline}.facts dt{color:#7f9f3f}.facts dd{color:#b4d95a}.facts .two dd{display:block}
+.facts img{width:calc(176*var(--u));height:calc(5*var(--u))}
+.num{font:calc(104*var(--u))/1 "Black Ops One",sans-serif;color:#b377ee;filter:url(#spray)}
+.sten{font:calc(26*var(--u))/1 "Black Ops One",sans-serif;color:#1e130d}
+.rail{position:absolute;inset:calc(615*var(--u)) 0 0;pointer-events:none;background:url(../assets/img/hop.webp) 50% calc(5*var(--u))/calc(62*var(--u)) no-repeat,url(../assets/img/line.webp) calc(17*var(--u)) calc(13*var(--u))/calc(162*var(--u)) calc(4*var(--u)) no-repeat,url(../assets/img/line.webp) calc(17*var(--u)) calc(55*var(--u))/calc(162*var(--u)) calc(4*var(--u)) no-repeat}
+.rail::after{content:"";position:absolute;inset:0;scale:-1 1;background:url(../assets/img/line.webp) calc(17*var(--u)) calc(13*var(--u))/calc(162*var(--u)) calc(4*var(--u)) no-repeat,url(../assets/img/line.webp) calc(17*var(--u)) calc(55*var(--u))/calc(162*var(--u)) calc(4*var(--u)) no-repeat}
+.key{font-size:calc(17*var(--u));letter-spacing:.08em;color:#b4d95a;text-decoration:none;z-index:1}
+@media(max-width:760px) and (orientation:portrait){
+  .lost{display:block}.lost .intro{padding:clamp(12px,3svh,30px) 0 0}
+  .lost h1{font-size:min(8.9vw,42px);white-space:nowrap}
+  .lost .intro p{font-size:16.5px;line-height:1.4;margin-top:10px}
+  .lost .strip{width:min(100%,300px);height:54px;margin:12px auto 0;font-size:23px}
+  .oops{--bw:min(76vw,340px,(100svh - 254px)*.478);margin:10px auto 0;left:5vw}
+}
+@media(max-height:480px) and (orientation:landscape){.lost h1{font-size:34px}.lost .intro p{font-size:16px;margin-top:8px}.lost .strip{height:50px;width:220px;font-size:21px}.top{padding-top:6px}.top img{width:110px}.oops{--bw:min(38vw,(100svh - 76px)*.478);margin-top:0}}
+@media(prefers-reduced-motion:reduce){.oops{animation:none}}
+@media(max-width:350px) and (orientation:portrait){.oops{--bw:min(76vw,(100svh - 272px)*.478)}}
+@media(prefers-reduced-motion:reduce){.oops{animation:none}}
