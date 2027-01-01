@@ -45,7 +45,7 @@
 </header>
 <main id="main">
 <div class="intro"><h1>How PintDex works</h1>
-      <p>Written for version 1.1.1. The <a href="https://github.com/Kaya0Hz/PintDex/blob/main/CHANGELOG.md" rel="noopener">changelog</a> lists what changed in each release.</p></div>
+      <p>Written for version 1.1.2. The <a href="https://github.com/Kaya0Hz/PintDex/blob/main/CHANGELOG.md" rel="noopener">changelog</a> lists what changed in each release.</p></div>
 <div class="docs">
 <nav class="toc" aria-label="On this page">
       <h2>On this page</h2>
@@ -66,7 +66,7 @@
         <h2>Install</h2>
         <h3>Android</h3>
         <ol>
-          <li>Download the latest APK from the <a href="https://github.com/Kaya0Hz/PintDex/releases" rel="noopener">Releases page</a>.</li>
+          <li>Download <code>PintDex-1.1.2.apk</code> from the <a href="https://github.com/Kaya0Hz/PintDex/releases" rel="noopener">Releases page</a>. It works on all supported phones. The other APKs are smaller versions for one processor type.</li>
           <li>Open it on your phone.</li>
           <li>PintDex isn&rsquo;t from the Play Store, so Android will ask you to allow installs from your browser or file app.</li>
         </ol>
@@ -126,7 +126,8 @@
             <tr><th>Purchase</th><td>Where you bought it (with saved places), purchase date and optional time, serving size and prices.</td></tr>
           </tbody>
         </table>
-        <p>A total cost you enter is what the card and Stats count. Without one, they use the price per unit for each drink.</p>
+        <p>A total cost you enter is what the card and Stats count. Without one, they use the price per unit for each drink. A price like 1,200 can mean two amounts, so PintDex asks which one you mean when you save.</p>
+        <p>If you go back before saving, PintDex asks before it throws the card away. If Android closes the app while you are filling in a card, the card and its photo come back when you open PintDex again.</p>
         <h3>Flavors</h3>
         <p>Pick up to three per beer. They stand on the shelves of a pantry, and your picks sit in a tasting paddle at the top. These are all 57:</p>
         <h4>Fruit</h4>
@@ -239,11 +240,12 @@
         <ul>
           <li>Export saves a backup with all your photos to a place you choose. On Android, you pick the place in the &ldquo;Save as&rdquo; screen.</li>
           <li>Import restores a backup. If the file isn&rsquo;t a PintDex backup, PintDex refuses it and nothing changes.</li>
+          <li>Android&rsquo;s own backup to Google is off for PintDex, so export a backup before you change phones.</li>
           <li>Settings shows the date of your last backup.</li>
           <li>The home screen shows a backup reminder once you have 5 or more beers and either no backup yet, 5 beers added since the last backup, or a last backup more than 30 days old. &ldquo;Later&rdquo; hides it for a week, and you can switch the reminder off in Settings.</li>
           <li>CSV export makes a spreadsheet of your beers, ratings and drinks for Excel or Google Sheets. A CSV isn&rsquo;t a backup. It has no photos and can&rsquo;t be imported.</li>
         </ul>
-        <div class="note">Erase all data offers a backup first, then asks you to type <code>ERASE</code>. Your settings stay.</div>
+        <div class="note">Erase all data offers a backup first, then asks you to type <code>ERASE</code>. It also clears leftover photo copies and half-filled cards. Your settings stay.</div>
       </section>
 
       <section id="settings">
